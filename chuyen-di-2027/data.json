@@ -1,0 +1,889 @@
+{
+ "days": {
+  "b1": {
+   "date": "",
+   "link": "https://vi.wikipedia.org/wiki/Bruxelles",
+   "meta": "Tàu: khoảng 3 giờ mỗi chiều từ Frankfurt",
+   "mode": "",
+   "move": "Tàu ICE thẳng Frankfurt → Bruxelles-Midi. Mua sớm thường €30–50/người/chiều.\nGrand-Place cách ga Bruxelles-Central 5 phút đi bộ.",
+   "pic": "guild",
+   "plan": [
+    "Quảng trường Grand-Place, tượng Manneken Pis, khu phố cổ.",
+    "Ăn bánh waffle, khoai tây chiên, mua sô-cô-la.",
+    "Atomium (xa trung tâm, đi metro).",
+    "Nếu đủ sức: Bruges cách Brussels 1 giờ tàu, đi thuyền trên kênh."
+   ],
+   "q": "Brussels Grand-Place",
+   "seg": "Bỉ",
+   "stops": [
+    "Bruxelles-Central",
+    "Grand-Place Bruxelles",
+    "Manneken Pis",
+    "Atomium"
+   ],
+   "tip": "Chọn 1 trong 2: Brussels hoặc Bruges. Đi cả hai trong 1 ngày từ Đức là quá dài.",
+   "title": "Bỉ trong ngày: Brussels (+ Bruges)",
+   "walk": 2
+  },
+  "d14": {
+   "date": "2027-04-14",
+   "link": "https://vi.wikipedia.org/wiki/Tarragona",
+   "meta": "Bay: khoảng 2 tiếng\nNgủ: Tarragona (€130, 4 người)",
+   "mode": "",
+   "move": "Xe buýt thẳng Bus Plana từ sân bay Barcelona đến Tarragona: khoảng 1 giờ 5 phút, khoảng 11 chuyến/ngày, khoảng €16/người, có 1 vali 20 kg mỗi người. Hãng Alsa rẻ hơn (khoảng €12) nhưng chỉ 4 chuyến/ngày và chậm hơn.\nRẻ hơn nữa: tàu R2 Nord về Barcelona Sants rồi tàu vùng R14/R15/R16 đến Tarragona, khoảng 2 giờ, phải đổi tàu với vali.\nThoải mái nhất: taxi hoặc xe đặt trước, khoảng €130–160 cho cả nhà.",
+   "pic": "roman",
+   "plan": [
+    "Bay buổi sáng Frankfurt (FRA) đến Barcelona (BCN).",
+    "Đi thẳng xuống Tarragona, nhận phòng, nghỉ.",
+    "Chiều tối: dạo Rambla Nova đến Balcó del Mediterrani (ban công nhìn biển), đấu trường La Mã bên bờ biển.",
+    "Ăn tối hải sản ở khu cảng cá El Serrallo."
+   ],
+   "q": "Tarragona Spain amphitheatre",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Barcelona El Prat Airport",
+    "Tarragona Amphitheatre",
+    "Balcó del Mediterrani Tarragona",
+    "El Serrallo Tarragona"
+   ],
+   "tip": "Khách sạn gần ga Tarragona hoặc Rambla Nova để sáng hôm sau ra cảng chỉ 5–10 phút taxi.",
+   "title": "Frankfurt → Barcelona → Tarragona",
+   "walk": 1
+  },
+  "d15": {
+   "date": "2027-04-15",
+   "link": "https://www.msccruises.com",
+   "meta": "Rời cảng: 18:00\nLên tàu: buổi trưa",
+   "mode": "walking",
+   "move": "Taxi từ khách sạn ra bến tàu khoảng 5–10 phút, khoảng €10. Gọi taxi qua lễ tân.",
+   "pic": "ship",
+   "plan": [
+    "Sáng: khu phố cổ Part Alta, nhà thờ chính tòa Tarragona (có dốc, đi chậm).",
+    "Trả phòng, taxi ra cảng, làm thủ tục lên tàu khoảng trưa.",
+    "Ăn trưa trên tàu, nhận cabin, tham gia buổi tập an toàn bắt buộc."
+   ],
+   "q": "Tarragona cathedral old town",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "sky": "eve",
+   "stops": [
+    "Catedral de Tarragona",
+    "Tarragona cruise terminal"
+   ],
+   "tip": "Để hộ chiếu, thẻ lên tàu, thuốc và đồ thay 1 ngày trong túi xách tay: vali có khi chiều tối mới tới cabin.",
+   "title": "Tarragona: lên tàu MSC",
+   "walk": 2
+  },
+  "d16": {
+   "date": "2027-04-16",
+   "link": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde",
+   "meta": "Trên bờ: 08:00–17:00\nVề tàu: trước 16:00",
+   "mode": "",
+   "move": "Tàu đỗ xa trung tâm: đi xe đưa đón của cảng (navette) ra Vieux-Port.\nLên Notre-Dame: tàu điện nhỏ du lịch (Petit Train) chạy từ Vieux-Port, khoảng €10–12/người, không phải leo dốc. Hoặc xe buýt số 60 từ Vieux-Port (vé khoảng €2).\nVé xe buýt, metro mua ở máy trong ga hoặc quẹt thẻ ngân hàng.",
+   "pic": "basilica",
+   "plan": [
+    "Cảng Cũ (Vieux-Port) và chợ cá buổi sáng.",
+    "Lên nhà thờ Notre-Dame de la Garde trên đồi, nhìn toàn thành phố.",
+    "Trưa: súp cá bouillabaisse hoặc hải sản quanh Vieux-Port.",
+    "Chiều: khu phố cổ Le Panier hoặc ngồi cà phê ven cảng."
+   ],
+   "q": "Marseille Notre-Dame de la Garde Vieux-Port",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Marseille cruise terminal",
+    "Vieux-Port Marseille",
+    "Notre-Dame de la Garde",
+    "Le Panier Marseille"
+   ],
+   "tip": "Ngày nhẹ nhàng nếu đi tàu điện nhỏ.",
+   "title": "Marseille, Pháp",
+   "walk": 2
+  },
+  "d17": {
+   "date": "2027-04-17",
+   "link": "https://vi.wikipedia.org/wiki/Genova",
+   "meta": "Trên bờ: 08:00–17:00\nTừ tàu: đi bộ 10–15 phút",
+   "mode": "walking",
+   "move": "Tàu đỗ ngay trung tâm, đi bộ được.\nĐỡ leo dốc: thang máy công cộng Castelletto Levante (từ Piazza Portello) lên điểm ngắm cảnh, dùng vé xe buýt AMT khoảng €2.\nMetro Genova có ga Darsena và San Giorgio gần cảng nếu mỏi chân.",
+   "pic": "lantern",
+   "plan": [
+    "Phố Via Garibaldi với các cung điện cổ (di sản UNESCO).",
+    "Quảng trường Piazza De Ferrari, nhà thờ San Lorenzo sọc trắng đen.",
+    "Ăn bánh focaccia và mì sốt pesto, đặc sản Genova.",
+    "Chiều: dạo Porto Antico bên cảng, vào thủy cung Acquario nếu muốn ngồi mát."
+   ],
+   "q": "Genova Via Garibaldi Porto Antico",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Stazione Marittima Genova",
+    "Via Garibaldi Genova",
+    "Piazza De Ferrari",
+    "Cattedrale di San Lorenzo Genova",
+    "Porto Antico Genova"
+   ],
+   "tip": "Phố cổ hẹp, có dốc và bậc. Nghỉ nhiều ở các quán cà phê.",
+   "title": "Genova, Ý",
+   "walk": 2
+  },
+  "d18": {
+   "date": "2027-04-18",
+   "link": "https://en.wikipedia.org/wiki/Colosseum",
+   "meta": "Trên bờ: 08:00–19:00\nVề tàu: trước 18:00\nNgày: Chủ nhật",
+   "mode": "",
+   "move": "Tự đi bằng tàu (gợi ý): xe buýt miễn phí từ tàu ra cổng cảng Largo della Pace, đi bộ khoảng 20 phút đến ga Civitavecchia (hoặc xe đưa đón trả phí khoảng €6).\nMua vé ngày BIRG khoảng €14/người ở quầy ga hoặc sạp báo (không bán online), nhớ dập vé trước khi lên tàu. Vé này dùng cả tàu đi về lẫn metro, xe buýt trong Roma. Nếu chỉ đi tàu: tàu FL5 đến Roma San Pietro €4,60/chiều, khoảng 50–60 phút, khoảng 30 phút có 1 chuyến.\nTrong Roma: taxi giữa các điểm, mỗi cuốc khoảng €10–15. Về tàu: đi chuyến từ San Pietro khoảng 16:00–16:30.\nPhương án khác: xe buýt SIT khoảng €25/người khứ hồi; xe riêng có tài xế €500–750 cả nhà; tour của tàu khoảng €110–120/người.",
+   "pic": "colosseum",
+   "plan": [
+    "Gợi ý tự đi bằng tàu hỏa: xuống ga Roma San Pietro, đi bộ 10 phút đến Quảng trường và Vương cung thánh đường Thánh Phêrô.",
+    "Taxi sang đền Pantheon, Đài phun nước Trevi, quảng trường Navona (gần nhau, đi bộ được).",
+    "Taxi đến Đấu trường Colosseum (ngắm bên ngoài, vào trong phải đặt vé trước có giờ).",
+    "Về từ ga Roma Termini hoặc San Pietro."
+   ],
+   "q": "Rome Colosseum St Peter Basilica Trevi",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Civitavecchia station",
+    "Roma San Pietro station",
+    "Basilica di San Pietro",
+    "Pantheon Roma",
+    "Fontana di Trevi",
+    "Colosseo",
+    "Roma Termini"
+   ],
+   "tip": "Chủ nhật này Bảo tàng Vatican đóng cửa. 12:00 Đức Giáo hoàng thường đọc kinh ở Quảng trường Thánh Phêrô, rất đông. Đây là ngày mệt nhất: giày êm, nước, mũ.",
+   "title": "Roma (cảng Civitavecchia)",
+   "walk": 3
+  },
+  "d19": {
+   "date": "2027-04-19",
+   "link": "https://vi.wikipedia.org/wiki/Palermo",
+   "meta": "Trên bờ: 11:00–20:00\nTừ tàu: đi bộ 10–15 phút",
+   "mode": "walking",
+   "move": "Đi bộ từ bến tàu theo Via Emerico Amari đến Teatro Massimo.\nXe buýt tham quan mở mui (City Sightseeing) chạy vòng các điểm chính, tiện cho bố mẹ.\nMonreale: taxi khoảng 25–30 phút, khoảng €25–30/chiều; hoặc xe buýt AMAT 389 từ Piazza Indipendenza.",
+   "pic": "domes",
+   "plan": [
+    "Nhà hát Teatro Massimo, ngã tư Quattro Canti.",
+    "Nhà thờ chính tòa Palermo.",
+    "Nhà nguyện Palatina trong Cung điện Norman: tranh ghép vàng rất đẹp.",
+    "Tùy sức: lên Monreale xem nhà thờ ghép vàng nổi tiếng.",
+    "Thử bánh cơm chiên arancine và bánh cannoli."
+   ],
+   "q": "Palermo cathedral Cappella Palatina",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Stazione Marittima Palermo",
+    "Teatro Massimo Palermo",
+    "Quattro Canti",
+    "Cattedrale di Palermo",
+    "Cappella Palatina"
+   ],
+   "tip": "Đường phố đông xe máy, đi sát nhau khi qua đường.",
+   "title": "Palermo, Sicilia",
+   "walk": 2
+  },
+  "d20": {
+   "date": "2027-04-20",
+   "link": "",
+   "meta": "Cả ngày: trên tàu",
+   "mode": "",
+   "move": "",
+   "pic": "ship",
+   "plan": [
+    "Nghỉ sau 4 ngày đi liền: ăn sáng muộn, bể bơi, spa.",
+    "Tối: chương trình biểu diễn của tàu."
+   ],
+   "q": "MSC cruise ship sea day",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "sky": "sea",
+   "stops": [],
+   "tip": "Đặt chỗ ăn và chỗ xem biểu diễn từ sáng trên ứng dụng MSC for Me.",
+   "title": "Ngày trên biển",
+   "walk": 1
+  },
+  "d21": {
+   "date": "2027-04-21",
+   "link": "https://vi.wikipedia.org/wiki/Ibiza",
+   "meta": "Trên bờ: 12:30–23:00\nVề tàu: trước 22:00",
+   "mode": "",
+   "move": "Tàu lớn thường đỗ ở bến Botafoc bên kia vịnh: đi đò nhỏ qua vịnh (vài euro) hoặc taxi khoảng 10 phút, khoảng €12–15.\nLên Dalt Vila: đi taxi lên tận cổng trên cao, rồi đi bộ xuống dốc. Đi xuống dễ hơn đi lên nhiều.",
+   "pic": "fortress",
+   "plan": [
+    "Phố cổ Dalt Vila trên đồi (di sản UNESCO), nhà thờ trên đỉnh.",
+    "Chiều: cà phê ở bến du thuyền Marina, chợ nhỏ trong phố.",
+    "Tối: ngắm hoàng hôn và ăn tối ven cảng."
+   ],
+   "q": "Ibiza Dalt Vila",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "sky": "eve",
+   "stops": [
+    "Ibiza port",
+    "Portal de ses Taules",
+    "Catedral de Ibiza",
+    "Marina Ibiza"
+   ],
+   "tip": "Không cần đi bãi biển hay club. Hoàng hôn là điểm nhấn của ngày này.",
+   "title": "Ibiza",
+   "walk": 2
+  },
+  "d22": {
+   "date": "2027-04-22",
+   "link": "https://vi.wikipedia.org/wiki/Valencia",
+   "meta": "Tàu cập: 07:00\nNgủ: Valencia",
+   "mode": "",
+   "move": "Từ bến tàu taxi về trung tâm khoảng 15 phút, khoảng €15.\nTrong thành phố: phố cổ đi bộ được, đường phẳng. Từ phố cổ ra Thành phố Nghệ thuật: xe buýt số 35 hoặc 95, hoặc taxi khoảng €10.",
+   "pic": "arts",
+   "plan": [
+    "Xuống tàu khoảng 8–9 giờ, gửi vali ở khách sạn.",
+    "Thành phố Nghệ thuật và Khoa học: kiến trúc trắng hiện đại, đường phẳng, có thể vào thủy cung Oceanogràfic.",
+    "Trưa: cơm paella đúng kiểu Valencia.",
+    "Chiều: chợ trung tâm Mercado Central, sàn giao dịch lụa La Lonja, nhà thờ chính tòa.",
+    "Đi dạo công viên Turia (lòng sông cũ thành công viên dài 9 km)."
+   ],
+   "q": "Valencia Ciudad de las Artes y las Ciencias old town",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Valencia cruise terminal",
+    "Ciudad de las Artes y las Ciencias",
+    "Mercado Central Valencia",
+    "La Lonja de la Seda",
+    "Catedral de Valencia"
+   ],
+   "tip": "Valencia đáng ở lại: phẳng, dễ đi, đồ ăn ngon, đủ cho 1 ngày rưỡi. Nên ở lại đêm 22/4 thay vì lên Madrid ngay sau khi xuống tàu.",
+   "title": "Valencia: xuống tàu, ngủ lại 1 đêm",
+   "walk": 2
+  },
+  "d23": {
+   "date": "2027-04-23",
+   "link": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium",
+   "meta": "Tàu nhanh: khoảng 1 giờ 50\nTour sân: khoảng 1,5–2 giờ\nNgủ: Madrid",
+   "mode": "",
+   "move": "Tàu: Renfe AVE, Iryo (nhận vé Interrail) hoặc Ouigo (rẻ, không nhận Interrail). Mua sớm thường khoảng €20–40/người.\nBernabéu: metro tuyến 10 đến ga Santiago Bernabéu, ra là tới sân. Hoặc taxi từ trung tâm khoảng €10–15.\nTrong Madrid: metro tiện, taxi trong trung tâm thường €8–15.",
+   "pic": "stadium",
+   "plan": [
+    "Sáng sớm: tàu nhanh từ ga Valencia Joaquín Sorolla, đến Madrid Atocha khoảng 10 giờ. Gửi vali ở khách sạn.",
+    "Khoảng 13:00: tour sân Santiago Bernabéu cho bố (bảo tàng cúp, phòng thay đồ, sân). Thứ 6 thường không có trận nên tour đủ.",
+    "Chiều: về khách sạn nghỉ 1–2 tiếng.",
+    "Tối: Puerta del Sol, Plaza Mayor, ăn ở chợ ẩm thực San Miguel."
+   ],
+   "q": "Santiago Bernabéu stadium tour",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Valencia Joaquín Sorolla",
+    "Madrid Puerta de Atocha",
+    "Estadio Santiago Bernabéu",
+    "Plaza Mayor Madrid",
+    "Mercado de San Miguel"
+   ],
+   "tip": "Vé tour Classic mua online €37/người (ở quầy €40). Ở khu Sol hoặc Gran Vía để buổi tối đi bộ ra Plaza Mayor.",
+   "title": "Valencia → Madrid, tour sân Bernabéu",
+   "walk": 2
+  },
+  "d24": {
+   "date": "2027-04-24",
+   "link": "",
+   "meta": "Bay: khoảng 2 giờ 30\nNên chọn chuyến: chiều hoặc tối",
+   "mode": "",
+   "move": "Cung điện Hoàng gia: metro ga Ópera, hoặc đi bộ 10 phút từ Sol.\nRa sân bay: taxi giá cố định khoảng €33, hoặc metro tuyến 8 (có phụ phí sân bay).",
+   "pic": "palace",
+   "plan": [
+    "Sáng: ngắm Cung điện Hoàng gia và nhà thờ Almudena từ bên ngoài, hoặc dạo công viên Retiro.",
+    "Trưa: lấy vali, ra sân bay Madrid Barajas, bay về Frankfurt."
+   ],
+   "q": "Palacio Real Madrid Retiro",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "stops": [
+    "Palacio Real de Madrid",
+    "Parque del Retiro",
+    "Aeropuerto Adolfo Suárez Madrid-Barajas"
+   ],
+   "tip": "Ra sân bay trước giờ bay khoảng 2 tiếng.",
+   "title": "Madrid → Frankfurt",
+   "walk": 1
+  },
+  "h1": {
+   "date": "",
+   "link": "https://en.wikipedia.org/wiki/Keukenhof",
+   "meta": "Ngủ: Leiden hoặc Haarlem",
+   "mode": "",
+   "move": "Tàu ICE Frankfurt → Amsterdam/Utrecht khoảng 4 giờ, rồi tàu đến Leiden.\nKeukenhof: mua vé kết hợp vào cửa + xe buýt Keukenhof Express từ ga Leiden hoặc sân bay Schiphol. Phải đặt giờ vào trước.",
+   "pic": "tulip",
+   "plan": [
+    "Tàu sang Hà Lan, nhận phòng ở Leiden.",
+    "Chiều: vườn hoa Keukenhof (mở khoảng cuối tháng 3 đến giữa tháng 5, nên đi giữa tháng 4).",
+    "Tối: dạo kênh và phố cổ Leiden."
+   ],
+   "q": "Keukenhof tulips",
+   "seg": "Hà Lan",
+   "stops": [
+    "Leiden Centraal",
+    "Keukenhof"
+   ],
+   "tip": "Đi buổi chiều muộn hoặc sáng sớm để tránh đông. Trong vườn có nhiều ghế nghỉ.",
+   "title": "Keukenhof, ngày 1",
+   "walk": 2
+  },
+  "h2": {
+   "date": "",
+   "link": "",
+   "meta": "Về: Frankfurt buổi chiều",
+   "mode": "",
+   "move": "Zaanse Schans: tàu từ Amsterdam Centraal đến ga Zaandijk Zaanse Schans khoảng 17 phút, đi bộ 10 phút.",
+   "pic": "tulip",
+   "plan": [
+    "Sáng: Zaanse Schans (làng cối xay gió) hoặc đi thuyền kênh ở Amsterdam.",
+    "Chiều: tàu về Đức."
+   ],
+   "q": "Zaanse Schans windmills",
+   "seg": "Hà Lan",
+   "stops": [
+    "Amsterdam Centraal",
+    "Zaanse Schans"
+   ],
+   "tip": "",
+   "title": "Hà Lan, ngày 2",
+   "walk": 2
+  },
+  "p1": {
+   "date": "",
+   "link": "https://vi.wikipedia.org/wiki/Paris",
+   "meta": "Tàu: khoảng 3 giờ 50 mỗi chiều từ Frankfurt",
+   "mode": "",
+   "move": "Tàu ICE hoặc TGV thẳng Frankfurt → Paris Est. Mua sớm (vé Sparpreis) thường €30–60/người/chiều.\nTrong Paris: metro phải leo nhiều bậc; với bố mẹ nên dùng thuyền Batobus và taxi.",
+   "pic": "eiffel",
+   "plan": [
+    "Đi tàu thuyền trên sông Seine (Batobus, lên xuống tùy ý): xem tháp Eiffel, Louvre, Nhà thờ Đức Bà mà ít phải đi bộ.",
+    "Nhà thờ Đức Bà Paris (đã mở cửa lại).",
+    "Montmartre và nhà thờ Sacré-Cœur: đi cáp kéo (funiculaire) lên đồi."
+   ],
+   "q": "Paris Eiffel Notre-Dame Seine",
+   "seg": "Paris",
+   "stops": [
+    "Paris Gare de l'Est",
+    "Notre-Dame de Paris",
+    "Tour Eiffel",
+    "Sacré-Cœur Montmartre"
+   ],
+   "tip": "8 tiếng ngồi tàu trong 1 ngày khá mệt cho người trên 60. Cân nhắc ngủ lại 1 đêm.",
+   "title": "Paris trong ngày",
+   "walk": 2
+  }
+ },
+ "estimates": {
+  "x00": {
+   "eur": 414,
+   "item": "Vé máy bay Frankfurt → Barcelona",
+   "note": "khoảng €60–150/người một chiều, tháng 4 là mùa cao điểm",
+   "order": 0,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x01": {
+   "eur": 64,
+   "item": "Xe buýt sân bay Barcelona → Tarragona",
+   "note": "Bus Plana khoảng €16/người",
+   "order": 1,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x02": {
+   "eur": 130,
+   "item": "Khách sạn Tarragona 1 đêm",
+   "note": "giá Linh đã xem",
+   "order": 2,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x03": {
+   "eur": 100,
+   "item": "Ăn tối 14/4 ở Tarragona",
+   "note": "",
+   "order": 3,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x04": {
+   "eur": 10,
+   "item": "Taxi ra cảng 15/4",
+   "note": "",
+   "order": 4,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x05": {
+   "eur": 2100,
+   "item": "Du thuyền MSC 7 đêm, trọn gói",
+   "note": "đã trả",
+   "order": 5,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x06": {
+   "eur": 60,
+   "item": "Marseille: tàu điện nhỏ lên Notre-Dame + xe đưa đón",
+   "note": "khoảng €12–15/người",
+   "order": 6,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x07": {
+   "eur": 16,
+   "item": "Genova: thang máy, xe buýt",
+   "note": "",
+   "order": 7,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x08": {
+   "eur": 100,
+   "item": "Roma: vé ngày BIRG + taxi trong thành phố",
+   "note": "BIRG khoảng €14/người",
+   "order": 8,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x09": {
+   "eur": 60,
+   "item": "Palermo: taxi Monreale hoặc xe buýt tham quan",
+   "note": "",
+   "order": 9,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x10": {
+   "eur": 30,
+   "item": "Ibiza: taxi lên Dalt Vila, đò qua vịnh",
+   "note": "",
+   "order": 10,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x11": {
+   "eur": 60,
+   "item": "Cà phê, kem trên bờ các ngày đi tàu",
+   "note": "3 bữa chính ăn trên tàu",
+   "order": 11,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x12": {
+   "eur": 15,
+   "item": "Taxi cảng Valencia → khách sạn",
+   "note": "",
+   "order": 12,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x13": {
+   "eur": 180,
+   "item": "Khách sạn Valencia 1 đêm",
+   "note": "2 phòng hoặc phòng gia đình, khoảng €150–230",
+   "order": 13,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x14": {
+   "eur": 100,
+   "item": "Tàu nhanh Valencia → Madrid",
+   "note": "Ouigo, Avlo, Iryo khoảng €15–30/người",
+   "order": 14,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x15": {
+   "eur": 220,
+   "item": "Khách sạn Madrid 1 đêm",
+   "note": "khoảng €180–260",
+   "order": 15,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x16": {
+   "eur": 148,
+   "item": "Tour sân Bernabéu",
+   "note": "€37/người mua online",
+   "order": 16,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x17": {
+   "eur": 300,
+   "item": "Ăn uống Valencia và Madrid (22–24/4)",
+   "note": "khoảng €25/người/bữa",
+   "order": 17,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x18": {
+   "eur": 70,
+   "item": "Metro, taxi Madrid + taxi ra sân bay",
+   "note": "taxi sân bay giá cố định khoảng €33",
+   "order": 18,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x19": {
+   "eur": 400,
+   "item": "Vé máy bay Madrid → Frankfurt",
+   "note": "khoảng €60–150/người một chiều",
+   "order": 19,
+   "seg": "Du thuyền & Tây Ban Nha"
+  },
+  "x20": {
+   "eur": 320,
+   "item": "Tàu Frankfurt ↔ Paris",
+   "note": "vé Super Sparpreis từ €39,99/người/chiều, mua sớm",
+   "order": 20,
+   "seg": "Paris"
+  },
+  "x21": {
+   "eur": 100,
+   "item": "Thuyền Batobus, tham quan",
+   "note": "",
+   "order": 21,
+   "seg": "Paris"
+  },
+  "x22": {
+   "eur": 150,
+   "item": "Ăn uống",
+   "note": "",
+   "order": 22,
+   "seg": "Paris"
+  },
+  "x23": {
+   "eur": 320,
+   "item": "Tàu Frankfurt ↔ Brussels",
+   "note": "khoảng €40/người/chiều nếu mua sớm",
+   "order": 23,
+   "seg": "Bỉ"
+  },
+  "x24": {
+   "eur": 150,
+   "item": "Ăn uống, sô-cô-la",
+   "note": "",
+   "order": 24,
+   "seg": "Bỉ"
+  },
+  "x25": {
+   "eur": 400,
+   "item": "Tàu Frankfurt ↔ Leiden/Amsterdam",
+   "note": "khoảng €40–60/người/chiều nếu mua sớm",
+   "order": 25,
+   "seg": "Hà Lan"
+  },
+  "x26": {
+   "eur": 180,
+   "item": "Khách sạn Leiden 1 đêm",
+   "note": "",
+   "order": 26,
+   "seg": "Hà Lan"
+  },
+  "x27": {
+   "eur": 150,
+   "item": "Vé Keukenhof + xe buýt",
+   "note": "vào cửa €22–23/người đầu tháng 4, mở 18/3–9/5/2027",
+   "order": 27,
+   "seg": "Hà Lan"
+  },
+  "x28": {
+   "eur": 200,
+   "item": "Ăn uống, Zaanse Schans",
+   "note": "",
+   "order": 28,
+   "seg": "Hà Lan"
+  }
+ },
+ "tickets": {
+  "t1": {
+   "carrier": "",
+   "cur": "EUR",
+   "date": "2027-04-14",
+   "kind": "flight",
+   "note": "4 vé, có hành lý ký gửi. Chọn chuyến buổi sáng.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Frankfurt → Barcelona"
+  },
+  "t10": {
+   "carrier": "",
+   "cur": "EUR",
+   "date": "2027-04-23",
+   "kind": "hotel",
+   "note": "Khu Sol, Gran Vía hoặc gần Atocha.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Khách sạn Madrid, 1 đêm (23/4)"
+  },
+  "t2": {
+   "carrier": "Xe buýt thẳng hoặc tàu R2 + R14/15/16",
+   "cur": "EUR",
+   "date": "2027-04-14",
+   "kind": "train",
+   "note": "Xem phần Di chuyển ngày 14/4.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Sân bay Barcelona → Tarragona"
+  },
+  "t3": {
+   "carrier": "MSC Cruises",
+   "cur": "EUR",
+   "date": "2027-04-15",
+   "kind": "ship",
+   "note": "Cabin có cửa sổ, 4 người lớn, trọn gói. Cập Valencia 22/4 lúc 07:00. Điền mã đặt chỗ vào đây.",
+   "price": 2100,
+   "ref": "",
+   "status": "done",
+   "time": "18:00",
+   "title": "Du thuyền MSC Tarragona → Valencia, 7 đêm"
+  },
+  "t4": {
+   "carrier": "Trenitalia Regionale",
+   "cur": "EUR",
+   "date": "2027-04-18",
+   "kind": "train",
+   "note": "Mua ở ga hoặc app Trenitalia ngay hôm đó. Chuyến về khoảng 16:00.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu Civitavecchia ↔ Roma"
+  },
+  "t5": {
+   "carrier": "Renfe / Iryo / Ouigo",
+   "cur": "EUR",
+   "date": "2027-04-23",
+   "kind": "train",
+   "note": "Ga Valencia Joaquín Sorolla.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu nhanh Valencia → Madrid Atocha"
+  },
+  "t6": {
+   "carrier": "Real Madrid",
+   "cur": "EUR",
+   "date": "2027-04-23",
+   "kind": "other",
+   "note": "Mua online, kiểm tra lịch thi đấu trước.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "13:00",
+   "title": "Tour sân Santiago Bernabéu"
+  },
+  "t7": {
+   "carrier": "",
+   "cur": "EUR",
+   "date": "2027-04-24",
+   "kind": "flight",
+   "note": "Chọn chuyến chiều hoặc tối.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Madrid → Frankfurt"
+  },
+  "t8": {
+   "carrier": "",
+   "cur": "EUR",
+   "date": "2027-04-14",
+   "kind": "hotel",
+   "note": "4 người. Nên gần ga hoặc Rambla Nova.",
+   "price": 130,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Khách sạn Tarragona, 1 đêm"
+  },
+  "t9": {
+   "carrier": "",
+   "cur": "EUR",
+   "date": "2027-04-22",
+   "kind": "hotel",
+   "note": "Gửi vali được từ sáng.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Khách sạn Valencia, 1 đêm"
+  }
+ },
+ "expenses": {
+  "e1": {
+   "amt": 2100,
+   "cat": "Du thuyền",
+   "cur": "EUR",
+   "date": "2027-04-15",
+   "desc": "Du thuyền MSC 7 đêm, 4 người, trọn gói",
+   "seg": "Du thuyền & Tây Ban Nha",
+   "who": "Linh"
+  }
+ },
+ "settings": {
+  "main": {
+   "people": 4,
+   "perPerson": 70000000
+  }
+ },
+ "photos": {
+  "07ur19q04wmgy9y1op0y": {
+   "asset": "photos/13d2ed1327838c2a19a909e0f4d372a2.jpg",
+   "at": "2026-12-01T13:17:53.545Z",
+   "caption": "08707c9c-acfe-4cce-95da-6fc223c41d8a_walking-in-the-historic-center-of-palermo-and-its-markets-xlarge",
+   "day": "d19",
+   "url": "photos/13d2ed1327838c2a19a909e0f4d372a2.jpg"
+  },
+  "2gskzyt4qv43rhx0t5w4": {
+   "asset": "photos/8f80e919947880d5d1810daf4cbfc814.webp",
+   "at": "2026-12-01T08:38:27.935Z",
+   "caption": "essential-and-enchanting-tarragona-roman-history-and-medieval-secrets-06",
+   "day": "d14",
+   "ord": 10,
+   "url": "photos/8f80e919947880d5d1810daf4cbfc814.webp"
+  },
+  "2mt5w7emt9ri9x8hkwf9": {
+   "asset": "photos/18419702512c42b68ab83e17fa4377ae.jpg",
+   "at": "2026-12-01T12:35:21.759Z",
+   "caption": "images",
+   "day": "d16",
+   "ord": 10,
+   "url": "photos/18419702512c42b68ab83e17fa4377ae.jpg"
+  },
+  "2ttgnn1pfh4y44q5402j": {
+   "asset": "photos/560607c273686c469c15f44560fdb223.jpg",
+   "at": "2026-12-01T12:35:23.787Z",
+   "caption": "marseille-4615791-Header Desktop",
+   "day": "d16",
+   "ord": 30,
+   "url": "photos/560607c273686c469c15f44560fdb223.jpg"
+  },
+  "54adisg4c44p7m7dhviu": {
+   "asset": "photos/cea5ed28c9fc776725da84ea4b2a455a.jpg",
+   "at": "2026-12-01T12:43:23.030Z",
+   "caption": "rome 4",
+   "day": "d18",
+   "url": "photos/cea5ed28c9fc776725da84ea4b2a455a.jpg"
+  },
+  "57uxopzku7k84m2eibcw": {
+   "asset": "photos/c7ea0054185ac239e23c06ac94e4bd70.jpg",
+   "at": "2026-12-01T12:38:35.275Z",
+   "caption": "caption",
+   "day": "d17",
+   "ord": 10,
+   "url": "photos/c7ea0054185ac239e23c06ac94e4bd70.jpg"
+  },
+  "5ened443nrbqt9gqzomv": {
+   "asset": "photos/31dcaf78f94be3ba74e5a5b46515df93.jpg",
+   "at": "2026-12-01T08:38:26.847Z",
+   "caption": "Tarragona",
+   "day": "d14",
+   "ord": 0,
+   "url": "photos/31dcaf78f94be3ba74e5a5b46515df93.jpg"
+  },
+  "5jt7nbvzzykx672xg2ni": {
+   "asset": "photos/7d2200a02c7401e37b2d72792695f248.jpg",
+   "at": "2026-12-01T12:43:20.939Z",
+   "caption": "trevi",
+   "day": "d18",
+   "url": "photos/7d2200a02c7401e37b2d72792695f248.jpg"
+  },
+  "682t4m2esuq6bgjgnil1": {
+   "asset": "photos/1ffb8ba31855a05dac1ce1470f6f6194.jpg",
+   "at": "2026-12-01T13:19:50.281Z",
+   "caption": "plm 3",
+   "day": "d19",
+   "url": "photos/1ffb8ba31855a05dac1ce1470f6f6194.jpg"
+  },
+  "6ypvsyg2q7ex1nfhu94v": {
+   "asset": "photos/480ff32788c78c23b70bc9c89357b76a.jpg",
+   "at": "2026-12-01T12:38:38.403Z",
+   "caption": "images (2)",
+   "day": "d17",
+   "ord": 30,
+   "url": "photos/480ff32788c78c23b70bc9c89357b76a.jpg"
+  },
+  "99r7z9g17d55g7hhr6p9": {
+   "asset": "photos/c6bac82aa09cd95fb9bea8d58a297aed.jpg",
+   "at": "2026-12-01T12:38:37.371Z",
+   "caption": "images (3)",
+   "day": "d17",
+   "ord": 20,
+   "url": "photos/c6bac82aa09cd95fb9bea8d58a297aed.jpg"
+  },
+  "aer9ckxpvpghocpc0dze": {
+   "asset": "photos/2a9ef954daaa239b125c9fca49941354.jpg",
+   "at": "2026-12-01T08:38:29.201Z",
+   "caption": "Tarragona-ciudad",
+   "day": "d14",
+   "ord": 20,
+   "url": "photos/2a9ef954daaa239b125c9fca49941354.jpg"
+  },
+  "bj101a1pkws5l5trofta": {
+   "asset": "photos/62d7499174ea74eb733307869536261f.jpg",
+   "at": "2026-12-01T12:35:24.928Z",
+   "caption": "Notre-Dame_de_la_Garde_aerial_view_2020",
+   "day": "d16",
+   "ord": 40,
+   "url": "photos/62d7499174ea74eb733307869536261f.jpg"
+  },
+  "clts5oxa27wfetbdy9u1": {
+   "asset": "photos/da8a6460edf9889fd12f7400d0106772.webp",
+   "at": "2026-12-01T12:38:39.465Z",
+   "caption": "du-lich-thanh-pho-Genova-y.jpg",
+   "day": "d17",
+   "ord": 40,
+   "url": "photos/da8a6460edf9889fd12f7400d0106772.webp"
+  },
+  "ez84shgmo73bvtbywabf": {
+   "asset": "photos/424ba566fc2cd0701ba58fd6a4080dea.webp",
+   "at": "2026-12-01T12:35:22.771Z",
+   "caption": "Marseille_Vieux_Port_109174584_c_Fotolia",
+   "day": "d16",
+   "ord": 20,
+   "url": "photos/424ba566fc2cd0701ba58fd6a4080dea.webp"
+  },
+  "ihd50m6x7kf1tu0rxj3p": {
+   "asset": "photos/c431e62811cad46eaad30f0eb6e0d237.webp",
+   "at": "2026-12-01T12:43:25.391Z",
+   "caption": "rom 2",
+   "day": "d18",
+   "url": "photos/c431e62811cad46eaad30f0eb6e0d237.webp"
+  },
+  "mxrolxelaoh5yvlzdo8s": {
+   "asset": "photos/a9d744fe897d3792a5c1c98b8c9dfa87.jpg",
+   "at": "2026-12-01T13:19:52.453Z",
+   "caption": "Palermo",
+   "day": "d19",
+   "url": "photos/a9d744fe897d3792a5c1c98b8c9dfa87.jpg"
+  },
+  "qjfzoyj7425itsndycxh": {
+   "asset": "photos/a4b3f1bc634de435cdf39ef2c0e69a3e.jpg",
+   "at": "2026-12-01T12:35:20.685Z",
+   "caption": "images (1)",
+   "day": "d16",
+   "ord": 0,
+   "url": "photos/a4b3f1bc634de435cdf39ef2c0e69a3e.jpg"
+  },
+  "rkamr3ibuot9v2mwvjl0": {
+   "asset": "photos/38c7621a30c3bf0c8bd763b4858c913f.jpg",
+   "at": "2026-12-01T13:19:51.357Z",
+   "caption": "plm2",
+   "day": "d19",
+   "url": "photos/38c7621a30c3bf0c8bd763b4858c913f.jpg"
+  },
+  "sm3j7o8ecd8cxk69xn24": {
+   "asset": "photos/d0b7f78372320275d96d2cd4c9576fe2.webp",
+   "at": "2026-12-01T12:38:36.335Z",
+   "caption": "20210311130011-san-pietro-porto-venere-liguria-gettyimages-515865124-1",
+   "day": "d17",
+   "ord": 0,
+   "url": "photos/d0b7f78372320275d96d2cd4c9576fe2.webp"
+  },
+  "t4r4loi1feafbu7v4gc9": {
+   "asset": "photos/912c3c19c88d8f4d660238f048dec800.jpg",
+   "at": "2026-12-01T13:17:52.132Z",
+   "caption": "Palermo",
+   "day": "d19",
+   "url": "photos/912c3c19c88d8f4d660238f048dec800.jpg"
+  },
+  "uwoasyumgrkifqu5k9t5": {
+   "asset": "photos/17e522c142eb0a653bab9d5a438289ed.jpg",
+   "at": "2026-12-01T12:43:24.272Z",
+   "caption": "rome 3",
+   "day": "d18",
+   "url": "photos/17e522c142eb0a653bab9d5a438289ed.jpg"
+  },
+  "zzslxc5eo0zsjzal9ypf": {
+   "asset": "photos/bbc70a217966fa49d4874b76025dcce3.jpg",
+   "at": "2026-12-01T12:43:26.761Z",
+   "caption": "rom 1",
+   "day": "d18",
+   "url": "photos/bbc70a217966fa49d4874b76025dcce3.jpg"
+  }
+ }
+}
