@@ -143,6 +143,8 @@ footer{color:var(--mut);font-size:13px}
 footer a{color:var(--sea2)}
 #sync{position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600;max-width:calc(100vw - 32px);box-shadow:0 4px 20px #0004}
 #sync.bad{background:var(--warn);color:#fff;border-radius:12px}
+nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weight:700}.cta.on{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;font-size:14px;background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}.cta+.cur,.cta.on+.cur{margin-left:8px}
+.viewnote{background:color-mix(in srgb,var(--lemon) 22%,var(--bg));border-radius:8px;padding:10px 14px;margin:0 0 14px;font-size:15px}.viewnote a{color:var(--sea2);font-weight:700}
 #edit-panel ol{padding-left:20px;font-size:15px}#edit-panel li{margin:6px 0}
 @media(max-width:860px){.dbody,.split,.hero .top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav a{padding:8px 10px;font-size:15px}.cur{margin-left:0}.day{grid-template-columns:minmax(0,1fr);gap:8px}.date{font-size:28px}.date small{display:inline;margin-left:8px}.tk{grid-template-columns:minmax(0,1fr)}.cat{grid-template-columns:7em minmax(0,1fr) auto}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:13px}}
@@ -172,6 +174,7 @@ footer a{color:var(--sea2)}
   <a href="#chi-tieu" data-t="chi-tieu">Chi tiêu</a>
   <a href="#anh" data-t="anh">Ảnh</a>
   <a href="#ghi-chu" data-t="ghi-chu">Ghi chú</a>
+  <a id="edit-cta" href="#ghi-chu" class="cta" hidden>✏️ Bật sửa</a><span id="edit-on" class="cta on" hidden>✏️ Đang sửa</span>
   <span class="cur" role="group" aria-label="Đơn vị tiền"><button id="c-EUR" data-cur="EUR">€</button><button id="c-VND" data-cur="VND">VND</button></span>
 </div></nav>
 
@@ -179,6 +182,7 @@ footer a{color:var(--sea2)}
 <section class="band" id="p-lich-trinh"><div class="wrap">
   <div class="toolbar"><h2 style="margin:0">Lịch trình</h2><button class="pri" id="add-day" hidden>+ Thêm ngày / hoạt động</button></div>
   <p class="note">Giờ tàu cập và rời cảng lấy từ lịch MSC. Chấm hồng là mức đi bộ: 1 nhẹ nhàng, 3 nhiều dốc. Về tàu muộn nhất 1 tiếng trước giờ rời cảng. Mỗi ngày có nút "Xem map" (lộ trình trên Google Maps) và "Xem ảnh", bấm "Sửa" để đổi lộ trình.</p>
+  <p class="viewnote" data-viewonly hidden>Đang ở chế độ xem. Muốn sửa lịch trình, thêm hay sửa ảnh từng ngày: <a href="#ghi-chu">bật Chế độ sửa</a>.</p>
   <div class="chips" id="segs"></div>
   <div class="days" id="days"><div class="empty">Đang tải lịch trình...</div></div>
 </div></section>
@@ -239,6 +243,7 @@ footer a{color:var(--sea2)}
 
 <section class="band" id="p-anh" hidden><div class="wrap">
   <div class="toolbar"><h2 style="margin:0">Ảnh chuyến đi</h2><label class="up" id="gal-up" hidden>+ Tải ảnh lên<input type="file" accept="image/*" multiple id="gal-file"></label></div>
+  <p class="viewnote" data-viewonly hidden>Đang ở chế độ xem. Muốn thêm, xóa, đổi chú thích hay sắp xếp ảnh: <a href="#ghi-chu">bật Chế độ sửa</a> (nhập mã một lần trên máy này).</p>
   <p class="tip">Ảnh tải ở đây vào thư viện chung. Ảnh tải ở từng ngày trong lịch trình sẽ hiện cả ở ngày đó.</p>
   <div class="gal" id="gal"></div>
 </div></section>
@@ -504,7 +509,7 @@ $('segs').addEventListener('click',e=>{const s=e.target.dataset.seg;if(s){seg=s;
 /* ---------- tabs + currency ---------- */
 const tabs=['lich-trinh','ve','du-tru','chi-tieu','anh','ghi-chu'];
 const route=()=>{const h=location.hash.slice(1);const t=tabs.includes(h)?h:'lich-trinh';tabs.forEach(n=>$('p-'+n).hidden=n!==t);document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.dataset.t===t))};
-addEventListener('hashchange',route);route();
+addEventListener('hashchange',()=>{route();if(location.hash==='#ghi-chu'&&!$('ep-off').hidden)setTimeout(()=>{$('edit-panel').scrollIntoView({behavior:'smooth',block:'center'});$('ep-tok').focus({preventScroll:true})},50)});route();
 const setCur=c=>{cur=c;try{localStorage.setItem('cur',c)}catch(e){}['EUR','VND'].forEach(k=>$('c-'+k).setAttribute('aria-pressed',k===c));renderAll()};
 document.querySelector('.cur').addEventListener('click',e=>{const c=e.target.dataset.cur;if(c)setCur(c)});
 
@@ -594,7 +599,7 @@ setCur(cur);
   S=res.data||{};COLS.forEach(c=>S[c]=S[c]||{});
   if(res.edit){db=store;assets=assetStore}
   downloads=dlStore;$('export').hidden=false;
-  $('ep-on').hidden=!db;$('ep-off').hidden=!!db;
+  $('ep-on').hidden=!db;$('ep-off').hidden=!!db;$('edit-cta').hidden=!!db;$('edit-on').hidden=!db;document.querySelectorAll('[data-viewonly]').forEach(e=>e.hidden=!!db);
   const watch=(c,set)=>store.collection(c).onSnapshot(s=>{set(s.docs.map(d=>({id:d.id,...d.data()})));renderAll()});
   watch('days',v=>days=v);watch('estimates',v=>ests=v);watch('tickets',v=>tickets=v);watch('expenses',v=>expenses=v);watch('photos',v=>photos=v);
   store.doc('settings/main').onSnapshot(s=>{if(s.exists)settings={...settings,...s.data()};renderExp()});
