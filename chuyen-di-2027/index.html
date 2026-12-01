@@ -268,7 +268,7 @@ nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weigh
         <li>Ngày đi Paris, Bỉ, Keukenhof: điền vào các mục "Chưa xếp ngày".</li>
         <li>Tiền du thuyền €2.100 ai trả? Trang đang ghi là Linh.</li>
       </ol>
-      <p class="tip">Bố mẹ và bác chỉ cần mở đường link trang này là xem được. Chỉ máy đã bật "Chế độ sửa" bên dưới mới sửa được.</p>
+      <p class="tip" id="share-tip">Bố mẹ và bác chỉ cần mở đường link trang này là xem được. Chỉ máy đã bật "Chế độ sửa" bên dưới mới sửa được.</p>
       <button id="export" hidden>Tải toàn bộ dữ liệu (JSON)</button>
       <div class="status" id="x-msg"></div>
     </div>
@@ -403,6 +403,37 @@ const loadData=async()=>{
   if(token){const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.dir}data.json?ref=${GH.branch}`,{cache:'no-store',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github.raw+json'}});if(r.ok)return {data:await r.json(),edit:true};
     if(r.status===401||r.status===403||r.status===404)setSync('Mã sửa không còn dùng được, trang chuyển sang chế độ xem. Vào mục Ghi chú để nhập mã mới.',true)}
   const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);return {data:await r.json(),edit:false}};
+
+/* ---------- Supabase: shared editing for everyone with the link ---------- */
+const SB={url:'',key:''};
+const sbOn=!!(SB.url&&SB.key);
+const sbH=(x={})=>({apikey:SB.key,...(/^eyJ/.test(SB.key)?{Authorization:'Bearer '+SB.key}:{}),...x});
+const sbReq=async(path,opt={})=>{const r=await fetch(SB.url+path,{...opt,cache:'no-store',headers:sbH(opt.headers)});if(!r.ok){const e=new Error('sb '+r.status);e.code='lỗi '+r.status;throw e}const t=await r.text();return t?JSON.parse(t):null};
+const UPS={'Content-Type':'application/json',Prefer:'resolution=merge-duplicates,return=minimal'};
+const sbPut=(c,id)=>sbReq('/rest/v1/docs',{method:'POST',headers:UPS,body:JSON.stringify({col:c,id,data:S[c][id]})});
+const sbDel=(c,id)=>sbReq(`/rest/v1/docs?col=eq.${encodeURIComponent(c)}&id=eq.${encodeURIComponent(id)}`,{method:'DELETE'});
+let pend=0;
+const track=p=>{pend++;setSync('Đang lưu...');return p.then(v=>{if(--pend===0)setSync('Đã lưu.');return v},e=>{pend--;setSync('Chưa lưu được ('+(e.code||'mất mạng')+'). Kiểm tra mạng rồi thử lại.',true);throw e})};
+const sbStore={
+  collection:c=>({onSnapshot:store.collection(c).onSnapshot,add:async o=>{const id=rid();(S[c]=S[c]||{})[id]=o;fire();await track(sbPut(c,id));return {id}}}),
+  doc:p=>{const [c,id]=p.split('/');return {onSnapshot:store.doc(p).onSnapshot,
+    update:async o=>{if(!S[c]?.[id])throw {code:'không tìm thấy'};S[c][id]={...S[c][id],...o};fire();await track(sbPut(c,id))},
+    set:async o=>{(S[c]=S[c]||{})[id]=o;fire();await track(sbPut(c,id))},
+    delete:async()=>{if(S[c])delete S[c][id];fire();await track(sbDel(c,id))}}}};
+const sbAssets={
+  upload:async f=>{const s=await shrink(f);if(s.buf.byteLength>20e6)throw {code:'tệp quá lớn (trên 20 MB)'};const name=rid()+'.'+s.ext;
+    await track(sbReq('/storage/v1/object/photos/'+name,{method:'POST',headers:{'Content-Type':s.type||'application/octet-stream','x-upsert':'true'},body:s.blob}));
+    return {url:SB.url+'/storage/v1/object/public/photos/'+name,id:'sb:'+name,contentType:s.type}},
+  delete:id=>/^sb:/.test(id||'')?sbReq('/storage/v1/object/photos/'+id.slice(3),{method:'DELETE'}).catch(()=>{}):Promise.resolve()};
+const sbLoad=async()=>{
+  const rows=[];for(let from=0;;from+=1000){const r=await fetch(SB.url+'/rest/v1/docs?select=col,id,data&order=col,id',{cache:'no-store',headers:sbH({Range:`${from}-${from+999}`})});if(!r.ok)throw new Error(r.status);const j=await r.json();rows.push(...j);if(j.length<1000)break}
+  if(!rows.length){const d=await (await fetch('data.json?t='+Date.now(),{cache:'no-store'})).json();const all=[];
+    Object.entries(d).forEach(([c,o])=>Object.entries(o||{}).forEach(([id,data])=>all.push({col:c,id,data})));
+    if(all.length)await sbReq('/rest/v1/docs',{method:'POST',headers:UPS,body:JSON.stringify(all)});return d}
+  const out={};rows.forEach(r=>(out[r.col]=out[r.col]||{})[r.id]=r.data);return out};
+const sbRefresh=async()=>{if(!sbOn||pend||document.querySelector('dialog[open]')||document.activeElement?.matches?.('input,textarea,select'))return;try{const d=await sbLoad();S=d;COLS.forEach(c=>S[c]=S[c]||{});fire()}catch(e){}};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')sbRefresh()});
+setInterval(()=>{if(document.visibilityState==='visible')sbRefresh()},60000);
 
 /* ---------- map ---------- */
 const P=[
@@ -595,11 +626,12 @@ setCur(cur);
 
 /* ---------- data ---------- */
 (async()=>{
-  let res;try{res=await loadData()}catch(e){$('days').innerHTML='<div class="empty">Không tải được dữ liệu. Thử tải lại trang.</div>';return}
+  let res;if(sbOn){try{res={data:await sbLoad(),edit:true,sb:true}}catch(e){setSync('Không kết nối được chỗ lưu chung, trang đang chỉ xem được. Thử tải lại sau.',true)}}
+  try{res=res||await loadData()}catch(e){$('days').innerHTML='<div class="empty">Không tải được dữ liệu. Thử tải lại trang.</div>';return}
   S=res.data||{};COLS.forEach(c=>S[c]=S[c]||{});
-  if(res.edit){db=store;assets=assetStore}
+  if(res.sb){db=sbStore;assets=sbAssets}else if(res.edit){db=store;assets=assetStore}
   downloads=dlStore;$('export').hidden=false;
-  $('ep-on').hidden=!db;$('ep-off').hidden=!!db;$('edit-cta').hidden=!!db;$('edit-on').hidden=!db;document.querySelectorAll('[data-viewonly]').forEach(e=>e.hidden=!!db);
+  $('ep-on').hidden=!db;$('ep-off').hidden=!!db;$('edit-cta').hidden=!!db||sbOn;$('edit-on').hidden=!db||sbOn;$('edit-panel').hidden=sbOn;document.querySelectorAll('[data-viewonly]').forEach(e=>e.hidden=!!db||sbOn);if(sbOn)$('share-tip').textContent='Ai có đường link này cũng xem, thêm ảnh, thêm chi tiêu và sửa được. Đừng đăng link lên mạng xã hội.';
   const watch=(c,set)=>store.collection(c).onSnapshot(s=>{set(s.docs.map(d=>({id:d.id,...d.data()})));renderAll()});
   watch('days',v=>days=v);watch('estimates',v=>ests=v);watch('tickets',v=>tickets=v);watch('expenses',v=>expenses=v);watch('photos',v=>photos=v);
   store.doc('settings/main').onSnapshot(s=>{if(s.exists)settings={...settings,...s.data()};renderExp()});
