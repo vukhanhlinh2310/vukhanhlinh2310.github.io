@@ -27,6 +27,8 @@ h3{font-size:22px}
 .fact span{font-size:13px;color:#ffe3ee}
 .fact b{color:var(--lemon)}
 .fig{position:relative;height:clamp(280px,38vw,440px);margin-top:18px}
+.mleg{display:none;gap:6px 16px;flex-wrap:wrap;font-size:13px;font-weight:600;color:#fff;padding:6px 0 16px}.mleg span{display:inline-flex;align-items:center;gap:6px}.mleg i{display:inline-block}
+@media(max-width:519px){.fig{height:400px}.mleg{display:flex}nav .wrap{gap:2px;padding-block:6px}.cur button{min-height:36px}nav a.cta{min-height:36px;padding:6px 12px}}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .fig text{font:600 13px "Be Vietnam Pro",sans-serif;paint-order:stroke;stroke:var(--sea);stroke-width:4px;fill:#fff}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -163,6 +165,7 @@ nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weigh
         <div class="fact"><b id="f-budget">280 tr ₫</b><span>ngân sách cả tháng, 4 người</span></div>
       </div>
     </div>
+    <div class="mleg" aria-hidden="true"><span><i style="width:22px;height:4px;background:#ffd23f;border-radius:2px"></i>tàu MSC</span><span><i style="width:22px;border-top:2px dotted #fff"></i>máy bay, tàu hỏa</span><span><i style="width:11px;height:11px;border-radius:50%;background:#ffb3d1"></i>đi chơi từ Đức</span></div>
     <div class="fig" id="map" role="img" aria-label="Bản đồ: Frankfurt đi Paris, Brussels, Keukenhof; bay Barcelona; du thuyền Tarragona, Marseille, Genova, Roma, Palermo, Ibiza, Valencia; tàu lên Madrid; bay về Frankfurt"></div>
   </div>
 </header>
@@ -453,7 +456,7 @@ const drawMap=()=>{
   const sea=['Tarragona','Marseille','Genova','Roma','Palermo','Ibiza','Valencia'];
   let sp='';for(let i=0;i<sea.length-1;i++)sp+=seg(sea[i],sea[i+1],i===4?-.12:.12)+' ';
   const sm=W<520;
-  const L={...Object.fromEntries(P.map(p=>[p.n,p.l]))};if(sm){L.Tarragona=[4,20,'start'];L.Madrid=[-4,-10,'middle']}
+  const L={...Object.fromEntries(P.map(p=>[p.n,p.l]))};if(sm){L.Tarragona=[2,22,'middle'];L.Madrid=[0,-12,'middle'];L.Marseille=[-8,-6,'end'];L.Barcelona=[8,4,'start'];L.Valencia=[-8,6,'end'];L.Genova=[8,-6,'start']}
   const dash=(d,o)=>`<path d="${d}" fill="none" stroke="#fff" stroke-opacity="${o}" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>`;
   const col={port:'#ffd23f',trip:'#ffb3d1',home:'#fff',city:'#fff'};
   mapEl.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
@@ -463,9 +466,9 @@ const drawMap=()=>{
    ${dash(seg('Frankfurt','Barcelona',.16),1)}${dash(seg('Barcelona','Tarragona',.2),1)}${dash(seg('Valencia','Madrid',.15),1)}${dash(seg('Madrid','Frankfurt',-.1),.45)}
    <path d="${sp}" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>
    ${P.map(p=>{const [x,y]=pt[p.n],l=L[p.n];return `<circle cx="${x}" cy="${y}" r="${p.k==='home'?8:6}" fill="${col[p.k]}" stroke="var(--sea)" stroke-width="2"/><text x="${x+l[0]}" y="${y+l[1]}" text-anchor="${l[2]}">${p.n}</text>`}).join('')}
-   <g transform="translate(6,18)"><line x1="0" y1="0" x2="26" y2="0" stroke="#ffd23f" stroke-width="4"/><text x="32" y="5" style="stroke-width:0">tàu MSC</text>
+   ${sm?'':`<g transform="translate(6,18)"><line x1="0" y1="0" x2="26" y2="0" stroke="#ffd23f" stroke-width="4"/><text x="32" y="5" style="stroke-width:0">tàu MSC</text>
    <line x1="0" y1="22" x2="26" y2="22" stroke="#fff" stroke-width="2" stroke-dasharray="2 7"/><text x="32" y="27" style="stroke-width:0">máy bay, tàu hỏa</text>
-   <circle cx="13" cy="44" r="6" fill="#ffb3d1"/><text x="32" y="49" style="stroke-width:0">đi chơi từ Đức</text></g>
+   <circle cx="13" cy="44" r="6" fill="#ffb3d1"/><text x="32" y="49" style="stroke-width:0">đi chơi từ Đức</text></g>`}
   </svg>`;
 };
 const mapRO=new ResizeObserver(drawMap);mapRO.observe(mapEl);
