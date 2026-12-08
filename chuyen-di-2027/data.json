@@ -1,28 +1,33 @@
 {
  "days": {
   "b1": {
-   "date": "",
+   "date": "2027-04-04",
    "link": "https://vi.wikipedia.org/wiki/Bruxelles",
-   "meta": "Tàu: khoảng 3 giờ mỗi chiều từ Frankfurt",
-   "mode": "",
-   "move": "Tàu ICE thẳng Frankfurt → Bruxelles-Midi. Mua sớm thường €30–50/người/chiều.\nGrand-Place cách ga Bruxelles-Central 5 phút đi bộ.",
+   "meta": "Eurostar Paris → Brussels: 1 giờ 22 phút\nTàu ICE Brussels → Frankfurt: khoảng 3 giờ, + 20–30 phút về Darmstadt\nVề đến nhà: khoảng 21–22 giờ",
+   "mode": "walking",
+   "move": "Sáng: Eurostar (trước đây là Thalys) từ Paris Gare du Nord → Bruxelles-Midi, 1 giờ 22 phút, vé từ khoảng €25–35/người nếu mua sớm. Nên đi chuyến khoảng 11–12 giờ.\nỞ Bruxelles-Midi: gửi túi ở tủ khóa trong ga, rồi đi tàu 4–5 phút sang ga Bruxelles-Central (gần như chuyến nào cũng dừng) hoặc taxi khoảng €10–15.\nChiều về: tàu ICE thẳng Bruxelles-Midi → Frankfurt Hbf, khoảng 3 giờ, chuyến 17–18 giờ. Rồi S-Bahn/RE về Darmstadt. Vé ICE mua sớm từ khoảng €30–40/người.",
    "pic": "guild",
    "plan": [
-    "Quảng trường Grand-Place, tượng Manneken Pis, khu phố cổ.",
-    "Ăn bánh waffle, khoai tây chiên, mua sô-cô-la.",
-    "Atomium (xa trung tâm, đi metro).",
-    "Nếu đủ sức: Bruges cách Brussels 1 giờ tàu, đi thuyền trên kênh."
+    "Sáng ở Paris: lên đồi Montmartre bằng cáp kéo (funiculaire), nhà thờ Sacré-Cœur. Gần Gare du Nord, taxi 10 phút.",
+    "Khoảng 13 giờ đến Brussels, xuống ga Bruxelles-Central.",
+    "Khu thương xá có mái kính Galeries Royales Saint-Hubert (5 phút đi bộ): đường bằng, có mái che, nhiều tiệm sô-cô-la.",
+    "Quảng trường Grand-Place, một trong những quảng trường đẹp nhất châu Âu. Ăn trưa muộn: khoai tây chiên, bánh waffle, món trai hấp (moules).",
+    "Đi bộ 5 phút đến tượng Manneken Pis.",
+    "Nếu còn sức: lên dốc nhẹ đến vườn Mont des Arts (nhìn toàn cảnh thành phố) và khu Sablon (tiệm sô-cô-la Wittamer, Pierre Marcolini; chợ đồ cổ Chủ nhật).",
+    "Khoảng 16:30 quay lại Bruxelles-Central, sang Midi lấy túi, lên tàu ICE về Đức."
    ],
    "q": "Brussels Grand-Place",
    "seg": "Bỉ",
    "stops": [
     "Bruxelles-Central",
+    "Galeries Royales Saint-Hubert",
     "Grand-Place Bruxelles",
     "Manneken Pis",
-    "Atomium"
+    "Mont des Arts",
+    "Place du Grand Sablon"
    ],
-   "tip": "Chọn 1 trong 2: Brussels hoặc Bruges. Đi cả hai trong 1 ngày từ Đức là quá dài.",
-   "title": "Bỉ trong ngày: Brussels (+ Bruges)",
+   "tip": "Hôm nay là Chủ nhật: khu Grand-Place đông khách du lịch, các tiệm sô-cô-la, quán ăn quanh đó phần lớn vẫn mở. Atomium xa trung tâm (khoảng 30 phút), chỉ đi nếu muốn chụp ảnh bên ngoài và đi taxi. Không nên thêm Bruges hôm nay.",
+   "title": "Paris → Brussels (3–4 tiếng) → về Darmstadt",
    "walk": 2
   },
   "d14": {
@@ -342,28 +347,125 @@
    "walk": 2
   },
   "p1": {
-   "date": "",
+   "date": "2027-04-03",
    "link": "https://vi.wikipedia.org/wiki/Paris",
-   "meta": "Tàu: khoảng 3 giờ 50 mỗi chiều từ Frankfurt",
+   "meta": "Tàu: khoảng 4–4,5 tiếng từ Darmstadt\nNgủ: Paris (gần ga Gare du Nord)",
    "mode": "",
-   "move": "Tàu ICE hoặc TGV thẳng Frankfurt → Paris Est. Mua sớm (vé Sparpreis) thường €30–60/người/chiều.\nTrong Paris: metro phải leo nhiều bậc; với bố mẹ nên dùng thuyền Batobus và taxi.",
+   "move": "Tàu ICE hoặc TGV thẳng Frankfurt Hbf → Paris Est khoảng 3 giờ 50 (một số chuyến dừng ở Mannheim, cách Darmstadt khoảng 30–40 phút). Từ Darmstadt ra Frankfurt Hbf khoảng 20–30 phút. Mua sớm (vé Sparpreis) thường €30–60/người.\nĐặt khách sạn gần Gare du Nord hoặc Gare de l'Est: 2 ga cách nhau 5 phút đi bộ, sáng hôm sau đi Brussels rất tiện.\nTrong Paris: metro phải leo nhiều bậc; với bố mẹ nên dùng thuyền Batobus và taxi.",
    "pic": "eiffel",
    "plan": [
-    "Đi tàu thuyền trên sông Seine (Batobus, lên xuống tùy ý): xem tháp Eiffel, Louvre, Nhà thờ Đức Bà mà ít phải đi bộ.",
-    "Nhà thờ Đức Bà Paris (đã mở cửa lại).",
-    "Montmartre và nhà thờ Sacré-Cœur: đi cáp kéo (funiculaire) lên đồi."
+    "Sáng: đi tàu sớm từ Darmstadt, đến Paris khoảng trưa. Gửi đồ ở khách sạn.",
+    "Chiều: thuyền Batobus trên sông Seine (lên xuống tùy ý): tháp Eiffel, bảo tàng Louvre, Nhà thờ Đức Bà Paris (đã mở cửa lại, vào miễn phí).",
+    "Tối: ngắm tháp Eiffel lên đèn (nhấp nháy 5 phút đầu mỗi giờ sau khi trời tối)."
    ],
    "q": "Paris Eiffel Notre-Dame Seine",
    "seg": "Paris",
    "stops": [
     "Paris Gare de l'Est",
     "Notre-Dame de Paris",
-    "Tour Eiffel",
-    "Sacré-Cœur Montmartre"
+    "Musée du Louvre",
+    "Tour Eiffel"
    ],
-   "tip": "8 tiếng ngồi tàu trong 1 ngày khá mệt cho người trên 60. Cân nhắc ngủ lại 1 đêm.",
-   "title": "Paris trong ngày",
+   "tip": "Hành lý gọn, 1 túi nhỏ mỗi người cho 2 ngày: hôm sau còn đi Brussels rồi mới về.",
+   "title": "Paris, ngủ lại 1 đêm",
    "walk": 2
+  },
+  "g01": {
+   "date": "2027-04-01",
+   "seg": "Đức",
+   "pic": "plane",
+   "walk": 1,
+   "mode": "",
+   "title": "Bố mẹ, bác sang Đức: Darmstadt",
+   "meta": "Ngủ: nhà Linh, Darmstadt",
+   "move": "Từ sân bay Frankfurt (FRA) về Darmstadt: xe bus thẳng về nhà khoảng 1 tiếng \nTrong Darmstadt: tàu điện (tram) và xe buýt, vé mua ở máy hoặc app RMV.",
+   "plan": [
+    "Đón bố mẹ và bác ở sân bay Frankfurt, về nhà, ăn uống nghỉ ngơi.",
+    "Chiều: dạo nhẹ quảng trường Luisenplatz, công viên Herrngarten, cung điện Darmstädter Schloss.",
+    "Đi ngủ sớm theo giờ Đức để bớt mệt do lệch múi giờ (Việt Nam nhanh hơn 5 tiếng)."
+   ],
+   "q": "Darmstadt Luisenplatz",
+   "link": "https://vi.wikipedia.org/wiki/Darmstadt",
+   "stops": [
+    "Frankfurt Airport",
+    "Darmstadt Luisenplatz",
+    "Herrngarten Darmstadt"
+   ],
+   "tip": "Ngày đầu chỉ đi bộ nhẹ, uống nhiều nước. Đừng xếp gì quan trọng."
+  },
+  "g02": {
+   "date": "2027-04-02",
+   "seg": "Đức",
+   "pic": "guild",
+   "walk": 2,
+   "mode": "walking",
+   "title": "Frankfurt và vùng lân cận",
+   "meta": "Tàu: Darmstadt → Frankfurt khoảng 20–30 phút",
+   "move": "Tàu S-Bahn S3/S4 hoặc tàu RE từ Darmstadt Hbf đến Frankfurt Hbf, rồi tàu điện ngầm U4/U5 2 trạm đến Dom/Römer.\nĐi 4–5 người trong ngày: vé nhóm trong ngày của RMV (Gruppentageskarte) thường rẻ hơn mua lẻ.\nThêm Mainz: tàu S8 hoặc RE từ Frankfurt khoảng 35 phút.",
+   "plan": [
+    "Quảng trường Römerberg với những ngôi nhà gỗ cổ, nhà thờ Dom Frankfurt.",
+    "Đi bộ qua cầu sắt Eiserner Steg ngắm sông Main và các tòa nhà chọc trời.",
+    "Trưa: chợ trong nhà Kleinmarkthalle, thử xúc xích và sốt xanh Grüne Soße.",
+    "Lên tầng ngắm cảnh Main Tower (có thang máy) nếu trời đẹp.",
+    "Nếu còn sức: tàu sang Mainz (nhà thờ lớn, phố cổ) khoảng 35 phút."
+   ],
+   "q": "Frankfurt Römerberg",
+   "link": "https://vi.wikipedia.org/wiki/Frankfurt_am_Main",
+   "stops": [
+    "Frankfurt Römerberg",
+    "Kaiserdom St. Bartholomäus",
+    "Eiserner Steg",
+    "Kleinmarkthalle Frankfurt",
+    "Main Tower"
+   ],
+   "tip": "Các điểm trong trung tâm Frankfurt gần nhau, đi bộ được, đường bằng phẳng."
+  },
+  "g05": {
+   "date": "2027-04-05",
+   "seg": "Đức",
+   "pic": "palace",
+   "walk": 2,
+   "mode": "",
+   "title": "Nghỉ ở Darmstadt (Heidelberg nếu có sức)",
+   "meta": "Tàu Darmstadt → Heidelberg: khoảng 45 phút–1 tiếng",
+   "move": "Heidelberg: tàu RE hoặc IC từ Darmstadt Hbf đến Heidelberg Hbf, rồi xe buýt 31/32/33 hoặc taxi đến phố cổ (Bismarckplatz/Rathaus-Bergbahn).\nLên lâu đài bằng tàu kéo leo núi Bergbahn từ ga Kornmarkt, vé khứ hồi gộp cả vé vào lâu đài, khoảng €9–12/người. Không phải leo dốc.\nỞ Darmstadt: tram/xe buýt đến Mathildenhöhe khoảng 10 phút từ Luisenplatz.",
+   "plan": [
+    "Nếu mệt sau 2 ngày Paris, Brussels: ngủ nướng, nấu ăn ở nhà.",
+    "Nhẹ nhàng trong Darmstadt: khu Mathildenhöhe (di sản UNESCO), tháp Cưới Hochzeitsturm, nhà thờ Nga có mái vòm vàng.",
+    "Nếu có sức đi Heidelberg: tàu kéo Bergbahn lên lâu đài Heidelberg, ngắm thùng rượu khổng lồ và toàn cảnh sông Neckar.",
+    "Đi bộ xuống phố chính Hauptstraße, qua Cây cầu Cổ (Alte Brücke)."
+   ],
+   "q": "Heidelberg Castle Alte Brücke",
+   "link": "https://vi.wikipedia.org/wiki/Heidelberg",
+   "stops": [
+    "Darmstadt Hbf",
+    "Heidelberg Kornmarkt",
+    "Schloss Heidelberg",
+    "Alte Brücke Heidelberg"
+   ],
+   "tip": "Quyết định sáng hôm đó tùy sức khỏe. Ngày mai phải dậy sớm đi Vechta nên tối nay ngủ sớm."
+  },
+  "g06": {
+   "date": "2027-04-06",
+   "seg": "Đức",
+   "pic": "train",
+   "walk": 1,
+   "mode": "transit",
+   "title": "Đi Vechta thăm dì Chung",
+   "meta": "Tàu: khoảng 5–5,5 tiếng, đổi tàu 1–2 lần\nĐến nơi: khoảng trưa",
+   "move": "Không có tàu thẳng. Thường đi tàu ICE/IC từ Darmstadt hoặc Frankfurt lên Bremen Hbf (khoảng 4 tiếng) hoặc Osnabrück, rồi tàu vùng NordWestBahn đến Vechta khoảng 1 tiếng.\nĐể đến khoảng 12 giờ: đi từ Darmstadt khoảng 6:30–7:00. Xem giờ chính xác và mua vé Sparpreis trên app DB Navigator.\nNên đặt chỗ ngồi (thêm khoảng €5/người) và chọn chuyến có thời gian đổi tàu từ 10 phút trở lên.",
+   "plan": [
+    "Sáng sớm đi tàu, ăn sáng mang theo trên tàu.",
+    "Khoảng trưa đến Vechta, gặp dì Chung."
+   ],
+   "q": "Vechta Bahnhof",
+   "link": "https://de.wikipedia.org/wiki/Vechta",
+   "stops": [
+    "Darmstadt Hbf",
+    "Bremen Hbf",
+    "Vechta"
+   ],
+   "tip": "Chuyến dài: mang nước, đồ ăn nhẹ, gối cổ. Dặn dì Chung giờ tàu đến để ra ga đón."
   }
  },
  "estimates": {
@@ -508,36 +610,36 @@
    "seg": "Du thuyền & Tây Ban Nha"
   },
   "x20": {
-   "eur": 320,
-   "item": "Tàu Frankfurt ↔ Paris",
-   "note": "vé Super Sparpreis từ €39,99/người/chiều, mua sớm",
+   "eur": 200,
+   "item": "Tàu Darmstadt → Paris (1 chiều)",
+   "note": "vé Sparpreis khoảng €30–60/người, mua sớm",
    "order": 20,
    "seg": "Paris"
   },
   "x21": {
    "eur": 100,
-   "item": "Thuyền Batobus, tham quan",
-   "note": "",
+   "item": "Thuyền Batobus, cáp kéo Montmartre",
+   "note": "Batobus vé ngày khoảng €20–25/người",
    "order": 21,
    "seg": "Paris"
   },
   "x22": {
-   "eur": 150,
-   "item": "Ăn uống",
+   "eur": 200,
+   "item": "Ăn uống 2 ngày Paris",
    "note": "",
    "order": 22,
    "seg": "Paris"
   },
   "x23": {
    "eur": 320,
-   "item": "Tàu Frankfurt ↔ Brussels",
-   "note": "khoảng €40/người/chiều nếu mua sớm",
+   "item": "Eurostar Paris → Brussels + ICE Brussels → Darmstadt",
+   "note": "khoảng €35/người Eurostar + €45/người ICE nếu mua sớm",
    "order": 23,
    "seg": "Bỉ"
   },
   "x24": {
-   "eur": 150,
-   "item": "Ăn uống, sô-cô-la",
+   "eur": 120,
+   "item": "Ăn uống, sô-cô-la, tủ gửi đồ ở Brussels",
    "note": "",
    "order": 24,
    "seg": "Bỉ"
@@ -569,6 +671,34 @@
    "note": "",
    "order": 28,
    "seg": "Hà Lan"
+  },
+  "x29": {
+   "eur": 220,
+   "item": "Khách sạn Paris 1 đêm (3/4)",
+   "note": "gần Gare du Nord / Gare de l'Est, 4 người",
+   "order": 22.5,
+   "seg": "Paris"
+  },
+  "x30": {
+   "eur": 120,
+   "item": "Đón sân bay 1/4, vé tàu Frankfurt 2/4",
+   "note": "taxi sân bay khoảng €60–80 cả nhà; vé nhóm RMV trong ngày",
+   "order": 30,
+   "seg": "Đức"
+  },
+  "x31": {
+   "eur": 100,
+   "item": "Heidelberg 5/4 (nếu đi)",
+   "note": "tàu khứ hồi + Bergbahn và lâu đài khoảng €9–12/người",
+   "order": 31,
+   "seg": "Đức"
+  },
+  "x32": {
+   "eur": 240,
+   "item": "Tàu Darmstadt → Vechta 6/4",
+   "note": "Sparpreis khoảng €40–70/người, có đặt chỗ",
+   "order": 32,
+   "seg": "Đức"
   }
  },
  "tickets": {
@@ -691,6 +821,66 @@
    "status": "todo",
    "time": "",
    "title": "Khách sạn Valencia, 1 đêm"
+  },
+  "t11": {
+   "carrier": "DB / SNCF (ICE hoặc TGV)",
+   "cur": "EUR",
+   "date": "2027-04-03",
+   "kind": "train",
+   "note": "Frankfurt Hbf (hoặc Mannheim) → Paris Est. Đi chuyến buổi sáng.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu Darmstadt → Paris"
+  },
+  "t12": {
+   "carrier": "",
+   "cur": "EUR",
+   "date": "2027-04-03",
+   "kind": "hotel",
+   "note": "4 người, gần Gare du Nord / Gare de l'Est.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Khách sạn Paris, 1 đêm (3/4)"
+  },
+  "t13": {
+   "carrier": "Eurostar",
+   "cur": "EUR",
+   "date": "2027-04-04",
+   "kind": "train",
+   "note": "Paris Gare du Nord → Bruxelles-Midi, chuyến khoảng 11–12 giờ.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Eurostar Paris → Brussels"
+  },
+  "t14": {
+   "carrier": "DB ICE",
+   "cur": "EUR",
+   "date": "2027-04-04",
+   "kind": "train",
+   "note": "Bruxelles-Midi → Frankfurt Hbf → Darmstadt, chuyến 17–18 giờ.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu Brussels → Darmstadt"
+  },
+  "t15": {
+   "carrier": "DB + NordWestBahn",
+   "cur": "EUR",
+   "date": "2027-04-06",
+   "kind": "train",
+   "note": "Đi khoảng 6:30–7:00 để đến Vechta khoảng trưa. Đổi tàu ở Bremen hoặc Osnabrück.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu Darmstadt → Vechta"
   }
  },
  "expenses": {
@@ -1092,6 +1282,41 @@
    "caption": "rom 1",
    "day": "d18",
    "url": "photos/bbc70a217966fa49d4874b76025dcce3.jpg"
+  },
+  "6v4cqg5ckhis1z3d18xd": {
+   "asset": "photos/6bfcf6e09b732e9d984968840d1bfaa2.jpg",
+   "at": "2026-12-08T15:47:31.379Z",
+   "caption": "roemerbergdieseelefrankfurts-5",
+   "day": "g02",
+   "url": "photos/6bfcf6e09b732e9d984968840d1bfaa2.jpg"
+  },
+  "9wjjp4ta3lcuk89evtbu": {
+   "asset": "photos/b9f3ae21e1dbaa19622e372c7e84d72a.jpg",
+   "at": "2026-12-08T15:47:30.275Z",
+   "caption": "images",
+   "day": "g02",
+   "url": "photos/b9f3ae21e1dbaa19622e372c7e84d72a.jpg"
+  },
+  "x2htnjp2qb05hyrgcbt3": {
+   "asset": "photos/7ac3325e4e60e2332e14758e95dad7d8.jpg",
+   "at": "2026-12-08T15:47:29.364Z",
+   "caption": "shutterstock_77607154",
+   "day": "g02",
+   "url": "photos/7ac3325e4e60e2332e14758e95dad7d8.jpg"
+  },
+  "b6mr66jflaqh5ki0jfa8": {
+   "asset": "photos/b826e0654c102809dfc60949f37abaad.jpg",
+   "at": "2026-12-08T15:45:07.719Z",
+   "caption": "TU_Darmstadt_studentsoftudarmstadt_Darmstadt_Hauptgebaeude_1300x0",
+   "day": "g01",
+   "url": "photos/b826e0654c102809dfc60949f37abaad.jpg"
+  },
+  "sw2l10lawk4b694yq289": {
+   "asset": "photos/ed97697e40b32e66f64a01b0e9910f26.jpg",
+   "at": "2026-12-08T15:45:08.765Z",
+   "caption": "TU_Darmstadt_studentsoftudarmstadtKaro5_1_1300x0",
+   "day": "g01",
+   "url": "photos/ed97697e40b32e66f64a01b0e9910f26.jpg"
   }
  }
 }
