@@ -378,10 +378,10 @@
    "mode": "",
    "title": "Bố mẹ, bác sang Đức: Darmstadt",
    "meta": "Ngủ: nhà Linh, Darmstadt",
-   "move": "Từ sân bay Frankfurt (FRA) về Darmstadt: xe buýt Airliner đi thẳng khoảng 25–30 phút, hoặc tàu S-Bahn/RE khoảng 30–40 phút (có thể phải đổi tàu). Mang vali thì taxi khoảng €60–80 cả nhà là thoải mái nhất.\nTrong Darmstadt: tàu điện (tram) và xe buýt, vé mua ở máy hoặc app RMV.",
+   "move": "Từ sân bay Frankfurt (FRA) về Darmstadt: xe bus thẳng về nhà khoảng 1 tiếng \nTrong Darmstadt: tàu điện (tram) và xe buýt, vé mua ở máy hoặc app RMV.",
    "plan": [
     "Đón bố mẹ và bác ở sân bay Frankfurt, về nhà, ăn uống nghỉ ngơi.",
-    "Chiều (nếu còn sức): dạo nhẹ quảng trường Luisenplatz, công viên Herrngarten, cung điện Darmstädter Schloss.",
+    "Chiều: dạo nhẹ quảng trường Luisenplatz, công viên Herrngarten, cung điện Darmstädter Schloss.",
     "Đi ngủ sớm theo giờ Đức để bớt mệt do lệch múi giờ (Việt Nam nhanh hơn 5 tiếng)."
    ],
    "q": "Darmstadt Luisenplatz",
@@ -1282,6 +1282,41 @@
    "caption": "rom 1",
    "day": "d18",
    "url": "photos/bbc70a217966fa49d4874b76025dcce3.jpg"
+  },
+  "6v4cqg5ckhis1z3d18xd": {
+   "asset": "photos/6bfcf6e09b732e9d984968840d1bfaa2.jpg",
+   "at": "2026-12-08T15:47:31.379Z",
+   "caption": "roemerbergdieseelefrankfurts-5",
+   "day": "g02",
+   "url": "photos/6bfcf6e09b732e9d984968840d1bfaa2.jpg"
+  },
+  "9wjjp4ta3lcuk89evtbu": {
+   "asset": "photos/b9f3ae21e1dbaa19622e372c7e84d72a.jpg",
+   "at": "2026-12-08T15:47:30.275Z",
+   "caption": "images",
+   "day": "g02",
+   "url": "photos/b9f3ae21e1dbaa19622e372c7e84d72a.jpg"
+  },
+  "x2htnjp2qb05hyrgcbt3": {
+   "asset": "photos/7ac3325e4e60e2332e14758e95dad7d8.jpg",
+   "at": "2026-12-08T15:47:29.364Z",
+   "caption": "shutterstock_77607154",
+   "day": "g02",
+   "url": "photos/7ac3325e4e60e2332e14758e95dad7d8.jpg"
+  },
+  "b6mr66jflaqh5ki0jfa8": {
+   "asset": "photos/b826e0654c102809dfc60949f37abaad.jpg",
+   "at": "2026-12-08T15:45:07.719Z",
+   "caption": "TU_Darmstadt_studentsoftudarmstadt_Darmstadt_Hauptgebaeude_1300x0",
+   "day": "g01",
+   "url": "photos/b826e0654c102809dfc60949f37abaad.jpg"
+  },
+  "sw2l10lawk4b694yq289": {
+   "asset": "photos/ed97697e40b32e66f64a01b0e9910f26.jpg",
+   "at": "2026-12-08T15:45:08.765Z",
+   "caption": "TU_Darmstadt_studentsoftudarmstadtKaro5_1_1300x0",
+   "day": "g01",
+   "url": "photos/ed97697e40b32e66f64a01b0e9910f26.jpg"
   }
  }
 }
