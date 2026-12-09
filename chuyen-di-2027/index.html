@@ -28,7 +28,7 @@ h3{font-size:22px}
 .fact b{color:var(--lemon)}
 .fig{position:relative;height:clamp(280px,38vw,440px);margin-top:18px}
 .mleg{display:none;gap:6px 16px;flex-wrap:wrap;font-size:13px;font-weight:600;color:#fff;padding:6px 0 16px}.mleg span{display:inline-flex;align-items:center;gap:6px}.mleg i{display:inline-block}
-@media(max-width:519px){.fig{height:400px}.mleg{display:flex}nav .wrap{gap:2px;padding-block:6px}.cur button{min-height:36px}nav a.cta{min-height:36px;padding:6px 12px}}
+@media(max-width:519px){.fig{height:400px}.mleg{display:flex}nav .wrap{gap:2px;padding-block:6px}.cur button{min-height:36px}}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .fig text{font:600 13px "Be Vietnam Pro",sans-serif;paint-order:stroke;stroke:var(--sea);stroke-width:4px;fill:#fff}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -145,9 +145,7 @@ footer{color:var(--mut);font-size:13px}
 footer a{color:var(--sea2)}
 #sync{position:fixed;left:50%;transform:translateX(-50%);bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600;max-width:calc(100vw - 32px);box-shadow:0 4px 20px #0004}
 #sync.bad{background:var(--warn);color:#fff;border-radius:12px}
-nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weight:700}.cta.on{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;font-size:14px;background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}.cta+.cur,.cta.on+.cur{margin-left:8px}
-.viewnote{background:color-mix(in srgb,var(--lemon) 22%,var(--bg));border-radius:8px;padding:10px 14px;margin:0 0 14px;font-size:15px}.viewnote a{color:var(--sea2);font-weight:700}
-#edit-panel ol{padding-left:20px;font-size:15px}#edit-panel li{margin:6px 0}
+#dlg-tok ol{padding-left:20px;font-size:15px}#dlg-tok li{margin:6px 0}
 @media(max-width:860px){.dbody,.split,.hero .top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav a{padding:8px 10px;font-size:15px}.cur{margin-left:0}.day{grid-template-columns:minmax(0,1fr);gap:8px}.date{font-size:28px}.date small{display:inline;margin-left:8px}.tk{grid-template-columns:minmax(0,1fr)}.cat{grid-template-columns:7em minmax(0,1fr) auto}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:13px}}
 </style>
@@ -177,7 +175,6 @@ nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weigh
   <a href="#chi-tieu" data-t="chi-tieu">Chi tiêu</a>
   <a href="#anh" data-t="anh">Ảnh</a>
   <a href="#ghi-chu" data-t="ghi-chu">Ghi chú</a>
-  <a id="edit-cta" href="#ghi-chu" class="cta" hidden>✏️ Bật sửa</a><span id="edit-on" class="cta on" hidden>✏️ Đang sửa</span>
   <span class="cur" role="group" aria-label="Đơn vị tiền"><button id="c-EUR" data-cur="EUR">€</button><button id="c-VND" data-cur="VND">VND</button></span>
 </div></nav>
 
@@ -185,7 +182,6 @@ nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weigh
 <section class="band" id="p-lich-trinh"><div class="wrap">
   <div class="toolbar"><h2 style="margin:0">Lịch trình</h2><button class="pri" id="add-day" hidden>+ Thêm ngày / hoạt động</button></div>
   <p class="note">Giờ tàu cập và rời cảng lấy từ lịch MSC. Chấm hồng là mức đi bộ: 1 nhẹ nhàng, 3 nhiều dốc. Về tàu muộn nhất 1 tiếng trước giờ rời cảng. Mỗi ngày có nút "Xem map" (lộ trình trên Google Maps) và "Xem ảnh", bấm "Sửa" để đổi lộ trình.</p>
-  <p class="viewnote" data-viewonly hidden>Đang ở chế độ xem. Muốn sửa lịch trình, thêm hay sửa ảnh từng ngày: <a href="#ghi-chu">bật Chế độ sửa</a>.</p>
   <div class="chips" id="segs"></div>
   <div class="days" id="days"><div class="empty">Đang tải lịch trình...</div></div>
 </div></section>
@@ -246,7 +242,6 @@ nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weigh
 
 <section class="band" id="p-anh" hidden><div class="wrap">
   <div class="toolbar"><h2 style="margin:0">Ảnh chuyến đi</h2><label class="up" id="gal-up" hidden>+ Tải ảnh lên<input type="file" accept="image/*" multiple id="gal-file"></label></div>
-  <p class="viewnote" data-viewonly hidden>Đang ở chế độ xem. Muốn thêm, xóa, đổi chú thích hay sắp xếp ảnh: <a href="#ghi-chu">bật Chế độ sửa</a> (nhập mã một lần trên máy này).</p>
   <p class="tip">Ảnh tải ở đây vào thư viện chung. Ảnh tải ở từng ngày trong lịch trình sẽ hiện cả ở ngày đó.</p>
   <div class="gal" id="gal"></div>
 </div></section>
@@ -271,30 +266,28 @@ nav a.cta,.cta{background:var(--lemon);color:#2a1024;margin-left:auto;font-weigh
         <li>Từ 7/4: ở lại Vechta mấy ngày, về Darmstadt hôm nào?</li>
         <li>Tiền du thuyền €2.100 ai trả? Trang đang ghi là Linh.</li>
       </ol>
-      <p class="tip" id="share-tip">Bố mẹ và bác chỉ cần mở đường link trang này là xem được. Chỉ máy đã bật "Chế độ sửa" bên dưới mới sửa được.</p>
+      <p class="tip" id="share-tip">Bố mẹ và bác chỉ cần mở đường link trang này là xem được. Ai cũng bấm sửa, thêm ảnh ngay trên trang được. Lần đầu lưu trên một máy, trang hỏi mã sửa một lần rồi nhớ luôn.</p> <button class="sm" id="tok-out" hidden>Quên mã sửa trên máy này</button>
       <button id="export" hidden>Tải toàn bộ dữ liệu (JSON)</button>
       <div class="status" id="x-msg"></div>
     </div>
   </div>
-  <div class="card" id="edit-panel" style="margin-top:24px;max-width:720px">
-    <h3 style="margin-bottom:8px">Chế độ sửa</h3>
-    <div id="ep-on" hidden><p style="margin:0 0 10px">Máy này đang sửa được. Mọi thay đổi (lịch trình, vé, chi tiêu, ảnh) tự lưu lên GitHub, cả nhà thấy sau khoảng 1 phút.</p><button id="ep-out">Thoát chế độ sửa trên máy này</button></div>
-    <form id="ep-off">
-      <p style="margin:0 0 10px">Người xem không cần làm gì. Muốn sửa trên một máy (điện thoại hay laptop), nhập mã sửa một lần, máy sẽ nhớ.</p>
-      <label style="display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)">Mã sửa (GitHub token)<input id="ep-tok" type="password" autocomplete="off" placeholder="github_pat_..."></label>
-      <button class="pri" style="margin-top:10px">Bật chế độ sửa</button>
-      <div class="status" id="ep-msg"></div>
-      <details style="margin-top:8px"><summary>Cách lấy mã sửa (làm một lần, khoảng 2 phút)</summary><ol>
+</div></section>
+</main>
+
+<dialog id="dlg-tok"><form id="tokform" method="dialog">
+  <h3 style="margin-bottom:8px">Nhập mã sửa để lưu</h3>
+  <p style="margin:0 0 10px">Máy này chưa có mã sửa nên chưa lưu được thay đổi lên trang. Nhập một lần, máy sẽ nhớ.</p>
+  <label style="display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)">Mã sửa (GitHub token)<input id="tok-in" type="password" autocomplete="off" placeholder="github_pat_..."></label>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="pri" id="tok-ok" value="ok">Lưu</button><button type="button" id="tok-no">Để sau</button></div>
+  <div class="status" id="tok-msg"></div>
+      <details style="margin-top:8px" open><summary>Cách lấy mã sửa (làm một lần, khoảng 2 phút)</summary><ol>
         <li>Đăng nhập GitHub, mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">trang tạo mã</a>.</li>
         <li>Token name: đặt tên gì cũng được, ví dụ "web chuyến đi". Expiration: chọn ngày sau chuyến đi, ví dụ 31/5/2027.</li>
         <li>Repository access: chọn "Only select repositories", chọn <b>vukhanhlinh2310.github.io</b>.</li>
         <li>Permissions: mở "Repository permissions", ở dòng <b>Contents</b> chọn "Read and write".</li>
         <li>Bấm "Generate token", chép mã (bắt đầu bằng github_pat_) rồi dán vào ô trên.</li>
       </ol><p class="tip">Đừng gửi mã này cho ai. Muốn thu hồi thì xóa nó ở trang Settings, Developer settings của GitHub.</p></details>
-    </form>
-  </div>
-</div></section>
-</main>
+</form></dialog>
 
 <dialog id="dlg-day"><form id="dform" class="grid" method="dialog">
   <h3 class="full">Ngày / hoạt động</h3>
@@ -371,7 +364,10 @@ const snap=c=>({docs:Object.entries(S[c]||{}).map(([id,d])=>({id,data:()=>d}))})
 const dsnap=(c,id)=>({exists:!!S[c]?.[id],data:()=>S[c]?.[id]});
 const fire=()=>LIS.forEach(l=>l.cb(l.id?dsnap(l.c,l.id):snap(l.c)));
 const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
-const ghApi=async(path,opt={})=>{const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.dir}${path}`,{...opt,cache:'no-store',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json',...(opt.headers||{})}});if(!r.ok){const e=new Error('GitHub '+r.status);e.code='lỗi GitHub '+r.status;e.status=r.status;throw e}return r.json()};
+let tokP=null;
+const askTok=()=>tokP||(tokP=new Promise((ok,no)=>{const d=$('dlg-tok');$('tok-in').value='';$('tok-msg').textContent='';d._ok=t=>{tokP=null;d.close();ok(t)};d._no=()=>{tokP=null;no({code:'chưa nhập mã sửa'})};d.showModal();$('tok-in').focus()}));
+const needTok=async()=>{if(!token)token=await askTok();return token};
+const ghApi=async(path,opt={})=>{await needTok();const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.dir}${path}`,{...opt,cache:'no-store',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json',...(opt.headers||{})}});if(!r.ok){if(r.status===401||r.status===403){token='';try{localStorage.removeItem('gh-token')}catch(x){}}const e=new Error('GitHub '+r.status);e.code=r.status===401||r.status===403?'mã sửa không dùng được':'lỗi GitHub '+r.status;e.status=r.status;throw e}return r.json()};
 const b64=buf=>{let s='';const a=new Uint8Array(buf);for(let i=0;i<a.length;i+=0x8000)s+=String.fromCharCode.apply(null,a.subarray(i,i+0x8000));return btoa(s)};
 let Q=Promise.resolve();const enqueue=fn=>{const p=Q.then(fn);Q=p.catch(()=>{});return p};
 const getSha=async p=>{try{return (await ghApi(p+'?ref='+GH.branch)).sha}catch(e){if(e.status===404)return undefined;throw e}};
@@ -380,7 +376,7 @@ const delFile=p=>enqueue(async()=>{const sha=await getSha(p);if(sha)await ghApi(
 const setSync=(t,bad)=>{const el=$('sync');el.textContent=t;el.hidden=!t;el.classList.toggle('bad',!!bad);clearTimeout(el._t);if(t&&!bad&&/^Đã lưu/.test(t))el._t=setTimeout(()=>el.hidden=true,6000)};
 let saveT=null,dirty=false;
 const save=()=>{dirty=true;setSync('Đang lưu...');clearTimeout(saveT);saveT=setTimeout(()=>{if(!dirty)return;dirty=false;
-  putFile('data.json',b64(new TextEncoder().encode(JSON.stringify(S,null,1))),'Cập nhật dữ liệu chuyến đi').then(()=>{if(!dirty)setSync('Đã lưu. Cả nhà thấy sau khoảng 1 phút.')}).catch(e=>{dirty=true;setSync('Chưa lưu được ('+(e.code||'mất mạng')+'). Sửa thêm một chỗ bất kỳ để thử lại, hoặc kiểm tra mã sửa.',true)})},900)};
+  putFile('data.json',b64(new TextEncoder().encode(JSON.stringify(S,null,1))),'Cập nhật dữ liệu chuyến đi').then(()=>{if(!dirty)setSync('Đã lưu. Cả nhà thấy sau khoảng 1 phút.');$('tok-out').hidden=!token}).catch(e=>{dirty=true;if(e.status===401||e.status===403)return save();setSync('Chưa lưu được ('+(e.code||'mất mạng')+'). Sửa thêm một chỗ bất kỳ để thử lại.',true)})},900)};
 addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
 const mut=()=>{fire();save()};
 const store={
@@ -404,8 +400,8 @@ const assetStore={
 const dlStore={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download=filename;document.body.append(a);a.click();a.remove()}};
 const loadData=async()=>{
   if(token){const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.dir}data.json?ref=${GH.branch}`,{cache:'no-store',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github.raw+json'}});if(r.ok)return {data:await r.json(),edit:true};
-    if(r.status===401||r.status===403||r.status===404)setSync('Mã sửa không còn dùng được, trang chuyển sang chế độ xem. Vào mục Ghi chú để nhập mã mới.',true)}
-  const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);return {data:await r.json(),edit:false}};
+    if(r.status===401||r.status===403||r.status===404){token='';try{localStorage.removeItem('gh-token')}catch(x){}}}
+  const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);return {data:await r.json(),edit:true}};
 
 /* ---------- Supabase: shared editing for everyone with the link ---------- */
 const SB={url:'',key:''};
@@ -543,7 +539,7 @@ $('segs').addEventListener('click',e=>{const s=e.target.dataset.seg;if(s){seg=s;
 /* ---------- tabs + currency ---------- */
 const tabs=['lich-trinh','ve','du-tru','chi-tieu','anh','ghi-chu'];
 const route=()=>{const h=location.hash.slice(1);const t=tabs.includes(h)?h:'lich-trinh';tabs.forEach(n=>$('p-'+n).hidden=n!==t);document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.dataset.t===t))};
-addEventListener('hashchange',()=>{route();if(location.hash==='#ghi-chu'&&!$('ep-off').hidden)setTimeout(()=>{$('edit-panel').scrollIntoView({behavior:'smooth',block:'center'});$('ep-tok').focus({preventScroll:true})},50)});route();
+addEventListener('hashchange',route);route();
 const setCur=c=>{cur=c;try{localStorage.setItem('cur',c)}catch(e){}['EUR','VND'].forEach(k=>$('c-'+k).setAttribute('aria-pressed',k===c));renderAll()};
 document.querySelector('.cur').addEventListener('click',e=>{const c=e.target.dataset.cur;if(c)setCur(c)});
 
@@ -634,17 +630,19 @@ setCur(cur);
   S=res.data||{};COLS.forEach(c=>S[c]=S[c]||{});
   if(res.sb){db=sbStore;assets=sbAssets}else if(res.edit){db=store;assets=assetStore}
   downloads=dlStore;$('export').hidden=false;
-  $('ep-on').hidden=!db;$('ep-off').hidden=!!db;$('edit-cta').hidden=!!db||sbOn;$('edit-on').hidden=!db||sbOn;$('edit-panel').hidden=sbOn;document.querySelectorAll('[data-viewonly]').forEach(e=>e.hidden=!!db||sbOn);if(sbOn)$('share-tip').textContent='Ai có đường link này cũng xem, thêm ảnh, thêm chi tiêu và sửa được. Đừng đăng link lên mạng xã hội.';
+  $('tok-out').hidden=sbOn||!token;if(sbOn)$('share-tip').textContent='Ai có đường link này cũng xem, thêm ảnh, thêm chi tiêu và sửa được. Đừng đăng link lên mạng xã hội.';
   const watch=(c,set)=>store.collection(c).onSnapshot(s=>{set(s.docs.map(d=>({id:d.id,...d.data()})));renderAll()});
   watch('days',v=>days=v);watch('estimates',v=>ests=v);watch('tickets',v=>tickets=v);watch('expenses',v=>expenses=v);watch('photos',v=>photos=v);
   store.doc('settings/main').onSnapshot(s=>{if(s.exists)settings={...settings,...s.data()};renderExp()});
   renderAll();
 })();
-$('ep-off').addEventListener('submit',async e=>{e.preventDefault();const t=$('ep-tok').value.trim();if(!t)return;$('ep-msg').textContent='Đang kiểm tra...';
+$('tokform').addEventListener('submit',async e=>{e.preventDefault();const t=$('tok-in').value.trim();if(!t)return;$('tok-msg').textContent='Đang kiểm tra...';
   try{const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}`,{headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}});const j=await r.json();
-    if(!r.ok||!j.permissions?.push){$('ep-msg').textContent='Mã này không có quyền sửa kho vukhanhlinh2310.github.io. Xem lại bước 3 và 4.';return}
-    try{localStorage.setItem('gh-token',t)}catch(x){}location.reload()}catch(x){$('ep-msg').textContent='Không kiểm tra được, thử lại khi có mạng.'}});
-$('ep-out').onclick=()=>{try{localStorage.removeItem('gh-token')}catch(x){}location.reload()};
+    if(!r.ok||!j.permissions?.push){$('tok-msg').textContent='Mã này không có quyền sửa kho vukhanhlinh2310.github.io. Xem lại bước 3 và 4.';return}
+    try{localStorage.setItem('gh-token',t)}catch(x){}$('dlg-tok')._ok(t)}catch(x){$('tok-msg').textContent='Không kiểm tra được, thử lại khi có mạng.'}});
+$('tok-no').onclick=()=>$('dlg-tok').close();
+$('dlg-tok').addEventListener('close',()=>{if(tokP)$('dlg-tok')._no()});
+$('tok-out').onclick=()=>{try{localStorage.removeItem('gh-token')}catch(x){}token='';$('tok-out').hidden=true};
 
 /* ---------- day editing ---------- */
 const DF=['date','seg','pic','walk','title','meta','move','tip','link','mode','q'];
