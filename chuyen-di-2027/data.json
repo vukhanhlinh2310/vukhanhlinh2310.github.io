@@ -284,23 +284,25 @@
   "d24": {
    "date": "2027-04-24",
    "link": "",
-   "meta": "Bay: khoảng 2 giờ 30\nNên chọn chuyến: chiều hoặc tối",
+   "meta": "Bay: khoảng 2 giờ 30\nNgủ: nhà dì Hiền, München",
    "mode": "",
-   "move": "Cung điện Hoàng gia: metro ga Ópera, hoặc đi bộ 10 phút từ Sol.\nRa sân bay: taxi giá cố định khoảng €33, hoặc metro tuyến 8 (có phụ phí sân bay).",
+   "move": "Cung điện Hoàng gia: metro ga Ópera, hoặc đi bộ 10 phút từ Sol.\nRa sân bay Madrid: taxi giá cố định khoảng €33, hoặc metro tuyến 8 (có phụ phí sân bay).\nSân bay München vào thành phố: tàu S-Bahn S1 hoặc S8, khoảng 40 phút. Vé ngày nhóm Airport-City-Day-Ticket (tối đa 5 người) rẻ hơn mua lẻ. Hoặc nhờ cậu Sơn, dì Hiền đón.",
    "pic": "palace",
    "plan": [
     "Sáng: ngắm Cung điện Hoàng gia và nhà thờ Almudena từ bên ngoài, hoặc dạo công viên Retiro.",
-    "Trưa: lấy vali, ra sân bay Madrid Barajas, bay về Frankfurt."
+    "Trưa: lấy vali, ra sân bay Madrid Barajas, bay đi München.",
+    "Chiều tối đến München, gặp cậu Sơn và dì Hiền, về nhà dì Hiền."
    ],
    "q": "Palacio Real Madrid Retiro",
    "seg": "Du thuyền & Tây Ban Nha",
    "stops": [
     "Palacio Real de Madrid",
     "Parque del Retiro",
-    "Aeropuerto Adolfo Suárez Madrid-Barajas"
+    "Aeropuerto Adolfo Suárez Madrid-Barajas",
+    "Munich Airport"
    ],
-   "tip": "Ra sân bay trước giờ bay khoảng 2 tiếng.",
-   "title": "Madrid → Frankfurt",
+   "tip": "Ra sân bay trước giờ bay khoảng 2 tiếng. Báo cậu Sơn, dì Hiền giờ hạ cánh để ra đón.",
+   "title": "Madrid → München thăm cậu Sơn, dì Hiền",
    "walk": 1
   },
   "h1": {
@@ -452,11 +454,12 @@
    "walk": 1,
    "mode": "transit",
    "title": "Đi Vechta thăm dì Chung",
-   "meta": "Tàu: khoảng 5–5,5 tiếng, đổi tàu 1–2 lần\nĐến nơi: khoảng trưa",
+   "meta": "Tàu: khoảng 5–5,5 tiếng, đổi tàu 1–2 lần\nĐến nơi: khoảng trưa\nNgủ: nhà dì Chung, Vechta (đêm 6 và 7/4)",
    "move": "Không có tàu thẳng. Thường đi tàu ICE/IC từ Darmstadt hoặc Frankfurt lên Bremen Hbf (khoảng 4 tiếng) hoặc Osnabrück, rồi tàu vùng NordWestBahn đến Vechta khoảng 1 tiếng.\nĐể đến khoảng 12 giờ: đi từ Darmstadt khoảng 6:30–7:00. Xem giờ chính xác và mua vé Sparpreis trên app DB Navigator.\nNên đặt chỗ ngồi (thêm khoảng €5/người) và chọn chuyến có thời gian đổi tàu từ 10 phút trở lên.",
    "plan": [
     "Sáng sớm đi tàu, ăn sáng mang theo trên tàu.",
-    "Khoảng trưa đến Vechta, gặp dì Chung."
+    "Khoảng trưa đến Vechta, gặp dì Chung.",
+    "Chiều tối: nghỉ ngơi, ăn cơm nhà với gia đình dì."
    ],
    "q": "Vechta Bahnhof",
    "link": "https://de.wikipedia.org/wiki/Vechta",
@@ -465,7 +468,248 @@
     "Bremen Hbf",
     "Vechta"
    ],
-   "tip": "Chuyến dài: mang nước, đồ ăn nhẹ, gối cổ. Dặn dì Chung giờ tàu đến để ra ga đón."
+   "tip": "Chuyến dài: mang nước, đồ ăn nhẹ, gối cổ. Dặn dì Chung giờ tàu đến để ra ga đón. Ở nhà dì nên không tốn tiền khách sạn; mang theo chút quà từ Việt Nam."
+  },
+  "g07": {
+   "date": "2027-04-07",
+   "seg": "Đức",
+   "pic": "home",
+   "walk": 1,
+   "mode": "walking",
+   "title": "Ở Vechta với dì Chung",
+   "meta": "Ngủ: nhà dì Chung, Vechta",
+   "move": "Trung tâm Vechta nhỏ, đi bộ được. Nếu đi xa hơn thì nhờ nhà dì Chung chở bằng ô tô.\nHồ Dümmer cách khoảng 30 phút đi ô tô, xe buýt rất thưa.",
+   "plan": [
+    "Sáng: ngủ bù sau chuyến tàu dài, ăn sáng ở nhà dì.",
+    "Dạo nhẹ phố đi bộ Große Straße, nhà thờ St. Georg, công viên Zitadellenpark (thành lũy cũ, đường bằng, nhiều cây).",
+    "Nếu nhà dì có ô tô và trời đẹp: ra hồ Dümmer ngồi cà phê ven hồ.",
+    "Tối: ăn cơm cùng gia đình dì, chuẩn bị đồ cho ngày mai đi Hannover."
+   ],
+   "q": "Vechta Zitadellenpark",
+   "link": "https://de.wikipedia.org/wiki/Vechta",
+   "stops": [
+    "Vechta Große Straße",
+    "Propsteikirche St. Georg Vechta",
+    "Zitadellenpark Vechta"
+   ],
+   "tip": "Ngày chơi với gia đình, không cần xếp nhiều. Hỏi trước giờ tàu đi Hannover sáng mai."
+  },
+  "g08": {
+   "date": "2027-04-08",
+   "seg": "Đức",
+   "pic": "train",
+   "walk": 1,
+   "mode": "transit",
+   "title": "Vechta → Hannover thăm dì Nụ",
+   "meta": "Tàu: khoảng 2,5–3 tiếng, đổi tàu 1 lần\nNgủ: nhà dì Nụ, Hannover (đêm 8, 9 và 10/4)",
+   "move": "Tàu vùng NordWestBahn từ Vechta đến Bremen Hbf hoặc Osnabrück Hbf (khoảng 1 tiếng), rồi tàu IC/ICE đến Hannover Hbf (khoảng 1–1,5 tiếng).\nMua vé Sparpreis trên app DB Navigator, chọn chuyến có thời gian đổi tàu từ 10 phút trở lên.\nRẻ hơn nếu không vội: vé nhóm Niedersachsen-Ticket (chỉ đi tàu vùng, chậm hơn khoảng 1 tiếng).",
+   "plan": [
+    "Sáng: chào dì Chung, đi tàu chuyến khoảng 9–10 giờ.",
+    "Trưa đến Hannover, dì Nụ đón ở ga, về nhà ăn trưa nghỉ ngơi.",
+    "Chiều (nếu còn sức): dạo hồ Maschsee hoặc phố đi bộ gần ga Hannover Hbf."
+   ],
+   "q": "Hannover Hauptbahnhof",
+   "link": "https://vi.wikipedia.org/wiki/Hannover",
+   "stops": [
+    "Vechta",
+    "Bremen Hbf",
+    "Hannover Hbf"
+   ],
+   "tip": "Ga Hannover Hbf rộng nhưng có thang máy ở mọi sân ga. Dặn dì Nụ giờ tàu đến."
+  },
+  "g09": {
+   "date": "2027-04-09",
+   "seg": "Đức",
+   "pic": "palace",
+   "walk": 2,
+   "mode": "transit",
+   "title": "Hannover: vườn Herrenhausen, Tòa thị chính",
+   "meta": "Ngủ: nhà dì Nụ, Hannover",
+   "move": "Đi tàu điện (Stadtbahn) với vé ngày nhóm GVH (TagesEinzelTicket/TagesGruppenTicket), mua ở máy hoặc app GVH.\nVườn Herrenhausen: tàu điện số 4 hoặc 5 đến trạm Herrenhäuser Gärten.\nTòa thị chính mới: tàu điện đến Aegidientorplatz hoặc Markthalle/Landtag, đi bộ 5 phút.",
+   "plan": [
+    "Sáng: vườn hoàng gia Herrenhäuser Gärten (Großer Garten), vườn kiểu Baroque, đầu tháng 4 đã có hoa xuân. Đường bằng, có ghế nghỉ.",
+    "Trưa: ăn ở chợ trong nhà Markthalle (nhiều quầy, có chỗ ngồi).",
+    "Chiều: Tòa thị chính mới (Neues Rathaus), đi thang máy chạy chéo theo mái vòm (Bogenaufzug) lên đỉnh ngắm toàn thành phố, không phải leo bậc.",
+    "Đi bộ ra hồ Maschsee ngay sau Tòa thị chính, ngồi cà phê ven hồ."
+   ],
+   "q": "Herrenhäuser Gärten Neues Rathaus Hannover",
+   "link": "https://de.wikipedia.org/wiki/Herrenh%C3%A4user_G%C3%A4rten",
+   "stops": [
+    "Herrenhäuser Gärten",
+    "Markthalle Hannover",
+    "Neues Rathaus Hannover",
+    "Maschsee"
+   ],
+   "tip": "Thang máy mái vòm chỉ chở ít người một lượt, có thể phải xếp hàng; vé khoảng €5/người. Kiểm tra giờ mở trước khi đi."
+  },
+  "g10": {
+   "date": "2027-04-10",
+   "seg": "Đức",
+   "pic": "guild",
+   "walk": 2,
+   "mode": "transit",
+   "title": "Hannover: phố cổ, hoặc đi Celle nửa ngày",
+   "meta": "Tàu Hannover → Celle: khoảng 20–40 phút\nNgủ: nhà dì Nụ, Hannover",
+   "move": "Celle: tàu S-Bahn S6/S7 (khoảng 40 phút) hoặc IC/ICE (khoảng 20 phút) từ Hannover Hbf. Từ ga Celle đi bộ 15 phút hoặc xe buýt vào phố cổ.\nPhố cổ Hannover: đi bộ từ ga theo đường kẻ đỏ trên vỉa hè (Roter Faden).",
+   "plan": [
+    "Nếu mệt: nghỉ ở nhà dì Nụ buổi sáng, chiều dạo phố cổ Hannover: nhà thờ Marktkirche, nhà Leibniz, bờ sông Leine có chợ trời sáng thứ Bảy (Flohmarkt).",
+    "Nếu có sức: đi Celle nửa ngày, phố cổ với hơn 400 ngôi nhà khung gỗ nhiều màu, lâu đài Celle màu trắng.",
+    "Tối: ăn cùng gia đình dì Nụ, xếp đồ cho ngày mai đi Berlin."
+   ],
+   "q": "Celle Altstadt Schloss",
+   "link": "https://de.wikipedia.org/wiki/Celle",
+   "stops": [
+    "Hannover Hbf",
+    "Celle Bahnhof",
+    "Schloss Celle",
+    "Celle Altstadt"
+   ],
+   "tip": "Hôm nay là thứ Bảy: phố cổ đông vui, cửa hàng mở đến chiều tối. Chợ trời bên sông Leine có sáng thứ Bảy."
+  },
+  "g11": {
+   "date": "2027-04-11",
+   "seg": "Đức",
+   "pic": "train",
+   "walk": 1,
+   "mode": "transit",
+   "title": "Hannover → Berlin thăm chú Kiên",
+   "meta": "Tàu ICE: khoảng 1 giờ 40, đi thẳng\nNgủ: nhà chú Kiên, Berlin (đêm 11 và 12/4)",
+   "move": "Tàu ICE thẳng Hannover Hbf → Berlin Hbf, khoảng 1 giờ 40, gần như mỗi giờ có chuyến. Vé Sparpreis mua sớm khoảng €20–40/người.\nỞ Berlin: S-Bahn, U-Bahn, xe buýt; vé ngày nhóm vùng AB (Kleingruppen-Tageskarte, tối đa 5 người) mua ở máy hoặc app BVG.",
+   "plan": [
+    "Sáng: chào dì Nụ, đi tàu ICE khoảng 10–11 giờ.",
+    "Trưa đến Berlin, chú Kiên đón, về nhà nghỉ.",
+    "Chiều (nếu còn sức): Cổng Brandenburg, tòa nhà Quốc hội Reichstag (lên mái vòm kính miễn phí, phải đăng ký trước), đài tưởng niệm người Do Thái."
+   ],
+   "q": "Brandenburger Tor Reichstag",
+   "link": "https://vi.wikipedia.org/wiki/Berlin",
+   "stops": [
+    "Berlin Hbf",
+    "Reichstagsgebäude",
+    "Brandenburger Tor",
+    "Denkmal für die ermordeten Juden Europas"
+   ],
+   "tip": "Hôm nay là Chủ nhật: siêu thị, cửa hàng đóng cửa. Mái vòm Reichstag: đăng ký online trên bundestag.de vài tuần trước, mang hộ chiếu."
+  },
+  "g12": {
+   "date": "2027-04-12",
+   "seg": "Đức",
+   "pic": "guild",
+   "walk": 2,
+   "mode": "transit",
+   "title": "Berlin: xe buýt 100, đảo Bảo tàng, bức tường",
+   "meta": "Ngủ: nhà chú Kiên, Berlin",
+   "move": "Ngắm Berlin không cần đi bộ nhiều: xe buýt công cộng số 100 hoặc 300 (xe 2 tầng, ngồi tầng trên) chạy qua hầu hết điểm nổi tiếng, dùng vé ngày nhóm AB.\nEast Side Gallery: S-Bahn đến Warschauer Straße hoặc Ostbahnhof.",
+   "plan": [
+    "Sáng: xe buýt 100 từ Alexanderplatz qua đại lộ Unter den Linden đến Cổng Brandenburg, ngồi tầng trên ngắm phố.",
+    "Đảo Bảo tàng (Museumsinsel), nhà thờ lớn Berliner Dom, quảng trường Gendarmenmarkt.",
+    "Trưa: ăn ở khu Hackescher Markt.",
+    "Chiều: đoạn bức tường Berlin còn lại East Side Gallery bên sông Spree, hoặc lên tháp truyền hình Fernsehturm ở Alexanderplatz.",
+    "Tối: ăn cùng gia đình chú Kiên."
+   ],
+   "q": "Berliner Dom Museumsinsel",
+   "link": "https://vi.wikipedia.org/wiki/Berlin",
+   "stops": [
+    "Alexanderplatz",
+    "Berliner Dom",
+    "Gendarmenmarkt",
+    "East Side Gallery"
+   ],
+   "tip": "Thứ Hai nhiều bảo tàng ở Berlin đóng cửa, nên hôm nay chủ yếu ngắm bên ngoài. Tối ngủ sớm, mai về Darmstadt."
+  },
+  "g13": {
+   "date": "2027-04-13",
+   "seg": "Đức",
+   "pic": "train",
+   "walk": 1,
+   "mode": "transit",
+   "title": "Berlin → Darmstadt, xếp đồ đi Tây Ban Nha",
+   "meta": "Tàu ICE: khoảng 4–4,5 tiếng\nNgủ: nhà Linh, Darmstadt",
+   "move": "Tàu ICE Berlin Hbf → Frankfurt Hbf, khoảng 4 tiếng (có chuyến thẳng), rồi S-Bahn/RE về Darmstadt khoảng 20–30 phút. Một số chuyến đổi ở Fulda hoặc Mannheim, có chuyến dừng thẳng ở Darmstadt.\nVé Sparpreis mua sớm khoảng €30–60/người, nên đặt chỗ ngồi.",
+   "plan": [
+    "Sáng: chào chú Kiên, đi tàu khoảng 9–10 giờ.",
+    "Chiều về Darmstadt, giặt đồ, xếp vali cho chuyến Tây Ban Nha và du thuyền.",
+    "Kiểm tra hộ chiếu, vé máy bay, thẻ lên tàu MSC, thuốc men, sạc điện thoại."
+   ],
+   "q": "Darmstadt Hauptbahnhof",
+   "link": "https://vi.wikipedia.org/wiki/Darmstadt",
+   "stops": [
+    "Berlin Hbf",
+    "Frankfurt Hbf",
+    "Darmstadt Hbf"
+   ],
+   "tip": "Ngày mai bay sớm: ăn tối nhẹ, ngủ sớm, đặt sẵn xe ra sân bay."
+  },
+  "g25": {
+   "date": "2027-04-25",
+   "seg": "Đức",
+   "pic": "guild",
+   "walk": 2,
+   "mode": "transit",
+   "title": "München: Marienplatz, Vườn Anh",
+   "meta": "Ngủ: nhà dì Hiền, München",
+   "move": "U-Bahn, S-Bahn, tàu điện với vé ngày nhóm MVV (Gruppen-Tageskarte, tối đa 5 người), mua ở máy hoặc app MVV.\nMarienplatz: S-Bahn/U-Bahn đến ga Marienplatz. Vườn Anh: U3/U6 đến Universität, hoặc xe buýt 54.",
+   "plan": [
+    "Sáng: quảng trường Marienplatz, xem đồng hồ chuông Glockenspiel lúc 11 giờ hoặc 12 giờ.",
+    "Nhà thờ Đức Bà Frauenkirche với hai tháp mái vòm.",
+    "Trưa: ăn món Bavaria (giò heo, xúc xích trắng, bánh pretzel) ở Hofbräuhaus hoặc quán quanh đó.",
+    "Chiều: dạo Vườn Anh (Englischer Garten), xem người lướt sóng trên sông Eisbach, ngồi nghỉ ở Tháp Trung Hoa (Chinesischer Turm)."
+   ],
+   "q": "Marienplatz Englischer Garten München",
+   "link": "https://vi.wikipedia.org/wiki/M%C3%BCnchen",
+   "stops": [
+    "Marienplatz",
+    "Frauenkirche München",
+    "Hofbräuhaus",
+    "Eisbachwelle",
+    "Chinesischer Turm"
+   ],
+   "tip": "Hôm nay là Chủ nhật: cửa hàng, chợ Viktualienmarkt đóng cửa, quán ăn vẫn mở. Nếu gia đình cậu dì muốn tụ họp ở nhà thì đổi sang ngày mai."
+  },
+  "g26": {
+   "date": "2027-04-26",
+   "seg": "Đức",
+   "pic": "palace",
+   "walk": 2,
+   "mode": "transit",
+   "title": "München: cung điện Nymphenburg, chợ Viktualienmarkt",
+   "meta": "Ngủ: nhà dì Hiền, München",
+   "move": "Cung điện Nymphenburg: tàu điện số 17 đến trạm Schloss Nymphenburg. Vé vào cung điện khoảng €8–10/người (gộp nhiều khu khoảng €15–20).\nViktualienmarkt: đi bộ 3 phút từ Marienplatz.",
+   "plan": [
+    "Sáng: cung điện mùa hè Nymphenburg, dạo vườn và kênh nước trước cung điện (đường bằng, rộng).",
+    "Trưa: chợ Viktualienmarkt, ăn ở các quầy, mua đặc sản làm quà.",
+    "Chiều: nghỉ ở nhà dì Hiền, ăn tối cùng gia đình cậu Sơn, dì Hiền.",
+    "Xếp đồ cho ngày mai về Darmstadt."
+   ],
+   "q": "Schloss Nymphenburg Viktualienmarkt",
+   "link": "https://de.wikipedia.org/wiki/Schloss_Nymphenburg",
+   "stops": [
+    "Schloss Nymphenburg",
+    "Viktualienmarkt"
+   ],
+   "tip": "Nếu mệt sau chuyến Tây Ban Nha: bỏ Nymphenburg, chỉ dạo chợ rồi về nhà nghỉ."
+  },
+  "g27": {
+   "date": "2027-04-27",
+   "seg": "Đức",
+   "pic": "train",
+   "walk": 1,
+   "mode": "transit",
+   "title": "München → Darmstadt, nghỉ ngơi",
+   "meta": "Tàu ICE: khoảng 3,5–4 tiếng\nNgủ: nhà Linh, Darmstadt",
+   "move": "Tàu ICE München Hbf → Frankfurt Hbf khoảng 3 giờ 15 (hoặc → Mannheim khoảng 3 giờ), rồi tàu vùng về Darmstadt 20–40 phút. Có chuyến IC/ICE dừng thẳng ở Darmstadt.\nVé Sparpreis mua sớm khoảng €30–60/người, nên đặt chỗ ngồi.",
+   "plan": [
+    "Sáng: chào cậu Sơn, dì Hiền, đi tàu khoảng 8–9 giờ.",
+    "Đầu giờ chiều về đến Darmstadt.",
+    "Nghỉ ngơi cả buổi chiều, giặt đồ, nấu ăn ở nhà."
+   ],
+   "q": "Darmstadt Hauptbahnhof",
+   "link": "https://vi.wikipedia.org/wiki/Darmstadt",
+   "stops": [
+    "München Hbf",
+    "Frankfurt Hbf",
+    "Darmstadt Hbf"
+   ],
+   "tip": "Sau gần 2 tuần đi liên tục, mấy ngày tới nên nghỉ ở nhà cho lại sức."
   }
  },
  "estimates": {
@@ -604,8 +848,8 @@
   },
   "x19": {
    "eur": 400,
-   "item": "Vé máy bay Madrid → Frankfurt",
-   "note": "khoảng €60–150/người một chiều",
+   "item": "Vé máy bay Madrid → München",
+   "note": "khoảng €60–150/người một chiều, Lufthansa/Iberia bay thẳng",
    "order": 19,
    "seg": "Du thuyền & Tây Ban Nha"
   },
@@ -699,6 +943,62 @@
    "note": "Sparpreis khoảng €40–70/người, có đặt chỗ",
    "order": 32,
    "seg": "Đức"
+  },
+  "x33": {
+   "eur": 140,
+   "item": "Tàu Vechta → Hannover 8/4",
+   "note": "Sparpreis khoảng €25–45/người",
+   "order": 33,
+   "seg": "Đức"
+  },
+  "x34": {
+   "eur": 120,
+   "item": "Hannover 9–10/4: vé ngày GVH, thang máy Tòa thị chính, vườn Herrenhausen, Celle",
+   "note": "Herrenhausen khoảng €10/người tháng 4, thang máy khoảng €5/người",
+   "order": 34,
+   "seg": "Đức"
+  },
+  "x35": {
+   "eur": 120,
+   "item": "Tàu ICE Hannover → Berlin 11/4",
+   "note": "Sparpreis khoảng €20–40/người",
+   "order": 35,
+   "seg": "Đức"
+  },
+  "x36": {
+   "eur": 120,
+   "item": "Berlin 11–12/4: vé ngày nhóm AB, tháp truyền hình (nếu lên)",
+   "note": "vé nhóm khoảng €30/ngày, Fernsehturm khoảng €25/người",
+   "order": 36,
+   "seg": "Đức"
+  },
+  "x37": {
+   "eur": 200,
+   "item": "Tàu ICE Berlin → Darmstadt 13/4",
+   "note": "Sparpreis khoảng €30–60/người",
+   "order": 37,
+   "seg": "Đức"
+  },
+  "x38": {
+   "eur": 140,
+   "item": "München 24–26/4: S-Bahn sân bay, vé ngày nhóm MVV, Nymphenburg",
+   "note": "",
+   "order": 38,
+   "seg": "Đức"
+  },
+  "x39": {
+   "eur": 200,
+   "item": "Tàu ICE München → Darmstadt 27/4",
+   "note": "Sparpreis khoảng €30–60/người",
+   "order": 39,
+   "seg": "Đức"
+  },
+  "x40": {
+   "eur": 300,
+   "item": "Ăn ngoài, quà cảm ơn các nhà dì Chung, dì Nụ, chú Kiên, cậu Sơn, dì Hiền",
+   "note": "ở nhà người thân nên không tính tiền khách sạn",
+   "order": 40,
+   "seg": "Đức"
   }
  },
  "tickets": {
@@ -791,12 +1091,12 @@
    "cur": "EUR",
    "date": "2027-04-24",
    "kind": "flight",
-   "note": "Chọn chuyến chiều hoặc tối.",
+   "note": "Chọn chuyến chiều. Báo cậu Sơn, dì Hiền giờ hạ cánh.",
    "price": 0,
    "ref": "",
    "status": "todo",
    "time": "",
-   "title": "Madrid → Frankfurt"
+   "title": "Madrid → München"
   },
   "t8": {
    "carrier": "",
@@ -881,6 +1181,66 @@
    "status": "todo",
    "time": "",
    "title": "Tàu Darmstadt → Vechta"
+  },
+  "t16": {
+   "carrier": "NordWestBahn + DB IC/ICE",
+   "cur": "EUR",
+   "date": "2027-04-08",
+   "kind": "train",
+   "note": "Đổi tàu ở Bremen hoặc Osnabrück. Chuyến khoảng 9–10 giờ.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu Vechta → Hannover"
+  },
+  "t17": {
+   "carrier": "DB ICE",
+   "cur": "EUR",
+   "date": "2027-04-11",
+   "kind": "train",
+   "note": "Đi thẳng, khoảng 1 giờ 40. Chuyến khoảng 10–11 giờ.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu ICE Hannover → Berlin"
+  },
+  "t18": {
+   "carrier": "DB ICE",
+   "cur": "EUR",
+   "date": "2027-04-13",
+   "kind": "train",
+   "note": "Berlin Hbf → Frankfurt Hbf → Darmstadt. Chuyến khoảng 9–10 giờ.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu ICE Berlin → Darmstadt"
+  },
+  "t19": {
+   "carrier": "DB ICE",
+   "cur": "EUR",
+   "date": "2027-04-27",
+   "kind": "train",
+   "note": "München Hbf → Frankfurt Hbf hoặc Mannheim → Darmstadt. Chuyến buổi sáng.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Tàu ICE München → Darmstadt"
+  },
+  "t20": {
+   "carrier": "Deutscher Bundestag",
+   "cur": "EUR",
+   "date": "2027-04-11",
+   "kind": "other",
+   "note": "Miễn phí, đăng ký trên bundestag.de vài tuần trước, mang hộ chiếu.",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "time": "",
+   "title": "Đăng ký lên mái vòm Reichstag"
   }
  },
  "expenses": {
