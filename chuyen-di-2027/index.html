@@ -155,7 +155,7 @@ footer a{color:var(--sea2)}
     <div class="top">
       <div>
         <h1>Tháng 4/2027 cùng bố mẹ và bác</h1>
-        <p>Một tháng ở Đức (nhà Linh ở Darmstadt), Paris 2 đêm (có Versailles), ghé Brussels nếu còn sức, thăm người thân ở Vechta, Hannover và Berlin, du thuyền MSC từ Tarragona qua Pháp, Ý, Ibiza đến Valencia, ghé Madrid, rồi bay về München thăm cậu Sơn, dì Hiền.</p>
+        <p>Một tháng ở Đức (nhà Linh ở Darmstadt), Paris 2 đêm (có Versailles), thăm người thân ở Vechta, Hannover và Berlin, du thuyền MSC từ Tarragona qua Pháp, Ý, Ibiza đến Valencia, ghé Madrid, rồi bay về München thăm cậu Sơn, dì Hiền.</p>
       </div>
       <div class="facts">
         <div class="fact"><b>1/4</b><span>bố mẹ và bác sang Đức</span></div>
@@ -166,7 +166,7 @@ footer a{color:var(--sea2)}
       </div>
     </div>
     <div class="mleg" aria-hidden="true"><span><i style="width:22px;height:4px;background:#ffd23f;border-radius:2px"></i>tàu MSC</span><span><i style="width:22px;border-top:2px dotted #fff"></i>máy bay, tàu hỏa</span><span><i style="width:11px;height:11px;border-radius:50%;background:#ffb3d1"></i>đi chơi từ Đức</span></div>
-    <div class="fig" id="map" role="img" aria-label="Bản đồ: Darmstadt đi Paris (2 đêm), Brussels tùy chọn, rồi về; đi Vechta, Hannover, Berlin rồi về; Keukenhof; bay Barcelona; du thuyền Tarragona, Marseille, Genova, Roma, Palermo, Ibiza, Valencia; tàu lên Madrid; bay München; tàu về Darmstadt"></div>
+    <div class="fig" id="map" role="img" aria-label="Bản đồ: Darmstadt đi Paris (2 đêm) rồi về; đi Vechta, Hannover, Berlin rồi về; Keukenhof; bay Barcelona; du thuyền Tarragona, Marseille, Genova, Roma, Palermo, Ibiza, Valencia; tàu lên Madrid; bay München; tàu về Darmstadt"></div>
   </div>
 </header>
 
@@ -348,7 +348,7 @@ const $=id=>document.getElementById(id);
 const RATE=30000;
 let db=null,assets=null,downloads=null,ests=[],days=[],tickets=[],expenses=[],photos=[],settings={perPerson:70000000,people:4},seg='Tất cả';
 let cur='VND';try{cur=localStorage.getItem('cur')||'VND'}catch(e){}
-const SEGS=['Đức','Paris','Bỉ','Hà Lan','Du thuyền & Tây Ban Nha'];
+const SEGS=['Đức','Paris','Hà Lan','Du thuyền & Tây Ban Nha'];
 const CATS=['Vé máy bay','Tàu, xe','Du thuyền','Khách sạn','Ăn uống','Tham quan','Mua sắm','Khác'];
 const WHO=['Linh','Bố','Mẹ','Bác'];
 const WD=['Chủ nhật','Thứ 2','Thứ 3','Thứ 4','Thứ 5','Thứ 6','Thứ 7'];
@@ -438,7 +438,7 @@ setInterval(()=>{if(document.visibilityState==='visible')sbRefresh()},60000);
 
 /* ---------- map ---------- */
 const P=[
- {n:'Darmstadt',lon:8.65,lat:49.87,k:'home',l:[8,-8,'start']},{n:'Vechta',lon:8.29,lat:52.73,k:'trip',l:[-8,4,'end']},{n:'Hannover',lon:9.73,lat:52.37,k:'trip',l:[0,20,'middle']},{n:'Berlin',lon:13.40,lat:52.52,k:'trip',l:[0,-12,'middle']},{n:'München',lon:11.58,lat:48.14,k:'trip',l:[10,4,'start']},{n:'Paris',lon:2.35,lat:48.86,k:'trip',l:[-8,4,'end']},{n:'Brussels',lon:4.35,lat:50.85,k:'trip',l:[-8,4,'end']},{n:'Keukenhof',lon:4.55,lat:52.27,k:'trip',l:[-8,4,'end']},
+ {n:'Darmstadt',lon:8.65,lat:49.87,k:'home',l:[8,-8,'start']},{n:'Vechta',lon:8.29,lat:52.73,k:'trip',l:[-8,4,'end']},{n:'Hannover',lon:9.73,lat:52.37,k:'trip',l:[0,20,'middle']},{n:'Berlin',lon:13.40,lat:52.52,k:'trip',l:[0,-12,'middle']},{n:'München',lon:11.58,lat:48.14,k:'trip',l:[10,4,'start']},{n:'Paris',lon:2.35,lat:48.86,k:'trip',l:[-8,4,'end']},{n:'Keukenhof',lon:4.55,lat:52.27,k:'trip',l:[-8,4,'end']},
  {n:'Barcelona',lon:2.17,lat:41.39,k:'city',l:[10,-6,'start']},{n:'Tarragona',lon:1.25,lat:41.11,k:'port',l:[-10,16,'end']},
  {n:'Marseille',lon:5.37,lat:43.30,k:'port',l:[0,-12,'middle']},{n:'Genova',lon:8.93,lat:44.41,k:'port',l:[10,-8,'start']},{n:'Roma',lon:11.80,lat:42.09,k:'port',l:[10,4,'start']},
  {n:'Palermo',lon:13.36,lat:38.12,k:'port',l:[0,22,'middle']},{n:'Ibiza',lon:1.43,lat:38.91,k:'port',l:[0,22,'middle']},{n:'Valencia',lon:-0.33,lat:39.45,k:'port',l:[-10,4,'end']},
@@ -460,7 +460,7 @@ const drawMap=()=>{
   mapEl.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
    <defs><pattern id="wv" width="22" height="12" patternUnits="userSpaceOnUse"><path d="M0 6 q5.5-5 11 0 t11 0" fill="none" stroke="#ffffff14" stroke-width="1.4"/></pattern></defs>
    <rect width="${W}" height="${H}" fill="url(#wv)"/>
-   ${dash(seg('Darmstadt','Paris',.1),.9)}${dash(seg('Paris','Brussels',.1),.9)}${dash(seg('Brussels','Darmstadt',.1),.9)}${dash(seg('Darmstadt','Keukenhof',-.1),.9)}${dash(seg('Darmstadt','Vechta',-.08),.9)}${dash(seg('Vechta','Hannover',.1),.9)}${dash(seg('Hannover','Berlin',.1),.9)}${dash(seg('Berlin','Darmstadt',.08),.9)}
+   ${dash(seg('Darmstadt','Paris',.1),.9)}${dash(seg('Darmstadt','Keukenhof',-.1),.9)}${dash(seg('Darmstadt','Vechta',-.08),.9)}${dash(seg('Vechta','Hannover',.1),.9)}${dash(seg('Hannover','Berlin',.1),.9)}${dash(seg('Berlin','Darmstadt',.08),.9)}
    ${dash(seg('Darmstadt','Barcelona',.16),1)}${dash(seg('Barcelona','Tarragona',.2),1)}${dash(seg('Valencia','Madrid',.15),1)}${dash(seg('Madrid','München',-.1),.45)}${dash(seg('München','Darmstadt',.1),.9)}
    <path d="${sp}" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>
    ${P.map(p=>{const [x,y]=pt[p.n],l=L[p.n];return `<circle cx="${x}" cy="${y}" r="${p.k==='home'?8:6}" fill="${col[p.k]}" stroke="var(--sea)" stroke-width="2"/><text x="${x+l[0]}" y="${y+l[1]}" text-anchor="${l[2]}">${p.n}</text>`}).join('')}
