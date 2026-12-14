@@ -1231,15 +1231,6 @@
    "desc": "Vé tàu Interrail cho 4 người, 10 ngày",
    "seg": "General",
    "who": "Linh"
-  },
-  "mxntx53ym3x4cg": {
-   "date": "2027-04-01",
-   "seg": "Đức",
-   "cat": "Vé máy bay",
-   "who": "Linh",
-   "desc": "k",
-   "amt": 90,
-   "cur": "EUR"
   }
  },
  "settings": {
