@@ -1,35 +1,5 @@
 {
  "days": {
-  "b1": {
-   "date": "2027-04-04",
-   "link": "https://vi.wikipedia.org/wiki/Bruxelles",
-   "meta": "Eurostar Paris → Brussels: 1 giờ 22 phút\nTàu ICE Brussels → Frankfurt: khoảng 3 giờ, + 20–30 phút về Darmstadt\nVề đến nhà: khoảng 21–22 giờ",
-   "mode": "walking",
-   "move": "Sáng: Eurostar (trước đây là Thalys) từ Paris Gare du Nord → Bruxelles-Midi, 1 giờ 22 phút, vé từ khoảng €25–35/người nếu mua sớm. Nên đi chuyến khoảng 11–12 giờ.\nỞ Bruxelles-Midi: gửi túi ở tủ khóa trong ga, rồi đi tàu 4–5 phút sang ga Bruxelles-Central (gần như chuyến nào cũng dừng) hoặc taxi khoảng €10–15.\nChiều về: tàu ICE thẳng Bruxelles-Midi → Frankfurt Hbf, khoảng 3 giờ, chuyến 17–18 giờ. Rồi S-Bahn/RE về Darmstadt. Vé ICE mua sớm từ khoảng €30–40/người.",
-   "pic": "guild",
-   "plan": [
-    "Sáng ở Paris: lên đồi Montmartre bằng cáp kéo (funiculaire), nhà thờ Sacré-Cœur. Gần Gare du Nord, taxi 10 phút.",
-    "Khoảng 13 giờ đến Brussels, xuống ga Bruxelles-Central.",
-    "Khu thương xá có mái kính Galeries Royales Saint-Hubert (5 phút đi bộ): đường bằng, có mái che, nhiều tiệm sô-cô-la.",
-    "Quảng trường Grand-Place, một trong những quảng trường đẹp nhất châu Âu. Ăn trưa muộn: khoai tây chiên, bánh waffle, món trai hấp (moules).",
-    "Đi bộ 5 phút đến tượng Manneken Pis.",
-    "Nếu còn sức: lên dốc nhẹ đến vườn Mont des Arts (nhìn toàn cảnh thành phố) và khu Sablon (tiệm sô-cô-la Wittamer, Pierre Marcolini; chợ đồ cổ Chủ nhật).",
-    "Khoảng 16:30 quay lại Bruxelles-Central, sang Midi lấy túi, lên tàu ICE về Đức."
-   ],
-   "q": "Brussels Grand-Place",
-   "seg": "Bỉ",
-   "stops": [
-    "Bruxelles-Central",
-    "Galeries Royales Saint-Hubert",
-    "Grand-Place Bruxelles",
-    "Manneken Pis",
-    "Mont des Arts",
-    "Place du Grand Sablon"
-   ],
-   "tip": "Hôm nay là Chủ nhật: khu Grand-Place đông khách du lịch, các tiệm sô-cô-la, quán ăn quanh đó phần lớn vẫn mở. Atomium xa trung tâm (khoảng 30 phút), chỉ đi nếu muốn chụp ảnh bên ngoài và đi taxi. Không nên thêm Bruges hôm nay.",
-   "title": "Paris → Brussels (3–4 tiếng) → về Darmstadt",
-   "walk": 2
-  },
   "d14": {
    "date": "2027-04-14",
    "link": "https://vi.wikipedia.org/wiki/Tarragona",
@@ -351,25 +321,29 @@
   "p1": {
    "date": "2027-04-03",
    "link": "https://vi.wikipedia.org/wiki/Paris",
-   "meta": "Tàu: khoảng 4–4,5 tiếng từ Darmstadt\nNgủ: Paris (gần ga Gare du Nord)",
+   "meta": "Thứ Bảy\nTàu: khoảng 4–4,5 tiếng từ Darmstadt\nNgủ: Paris, đêm 1/2 (gần Gare de l'Est / Gare du Nord)",
    "mode": "",
-   "move": "Tàu ICE hoặc TGV thẳng Frankfurt Hbf → Paris Est khoảng 3 giờ 50 (một số chuyến dừng ở Mannheim, cách Darmstadt khoảng 30–40 phút). Từ Darmstadt ra Frankfurt Hbf khoảng 20–30 phút. Mua sớm (vé Sparpreis) thường €30–60/người.\nĐặt khách sạn gần Gare du Nord hoặc Gare de l'Est: 2 ga cách nhau 5 phút đi bộ, sáng hôm sau đi Brussels rất tiện.\nTrong Paris: metro phải leo nhiều bậc; với bố mẹ nên dùng thuyền Batobus và taxi.",
+   "move": "Tàu ICE hoặc TGV thẳng Frankfurt Hbf → Paris Est khoảng 3 giờ 50 (một số chuyến dừng ở Mannheim). Từ Darmstadt ra Frankfurt Hbf khoảng 20–30 phút. Giá bahn.de xem ngày 14/12/2026: chuyến 6:30, Super Sparpreis Europa €179,96 cho cả 4 người.\nKhách sạn gần Gare de l'Est hoặc Gare du Nord (2 ga cách nhau 5 phút đi bộ): đến nơi gửi đồ ngay, ngày 5/4 về Đức (Gare de l'Est) hoặc đi Brussels (Gare du Nord) đều gần.\nTrong Paris: metro phải leo nhiều bậc; với bố mẹ và bác nên đi taxi/Uber (1 xe đủ 4 người) cho các chặng dài.\nTàu trên sông Seine: Bateaux Parisiens (bến dưới chân tháp Eiffel) hoặc Vedettes du Pont Neuf (bến ở đảo Île de la Cité), khoảng 1 tiếng, khoảng €18–22/người, mua online trước.",
    "pic": "eiffel",
    "plan": [
-    "Sáng: đi tàu sớm từ Darmstadt, đến Paris khoảng trưa. Gửi đồ ở khách sạn.",
-    "Chiều: thuyền Batobus trên sông Seine (lên xuống tùy ý): tháp Eiffel, bảo tàng Louvre, Nhà thờ Đức Bà Paris (đã mở cửa lại, vào miễn phí).",
-    "Tối: ngắm tháp Eiffel lên đèn (nhấp nháy 5 phút đầu mỗi giờ sau khi trời tối)."
+    "Sáng: đi tàu sớm từ Darmstadt, đến Paris Est khoảng trưa. Gửi đồ ở khách sạn, ăn trưa gần ga.",
+    "Chiều: Nhà thờ Đức Bà Paris (đã mở cửa lại, vào miễn phí) trên đảo Île de la Cité, đi bộ dọc bờ sông qua cầu Pont Neuf đến sân kim tự tháp kính của Louvre (xem bên ngoài, vào bảo tàng sáng 5/4) và vườn Tuileries.",
+    "Cuối chiều: taxi đến quảng trường Trocadéro, chỗ chụp ảnh tháp Eiffel đẹp nhất. Ăn tối sớm gần đó.",
+    "Tối: đi tàu du ngoạn trên sông Seine khoảng 1 tiếng. Đầu tháng 4 trời tối khoảng 20:30, nên chọn chuyến khoảng 20:30–21:00 để thấy Paris lên đèn và tháp Eiffel nhấp nháy (5 phút đầu mỗi giờ sau khi trời tối).",
+    "Taxi về khách sạn."
    ],
-   "q": "Paris Eiffel Notre-Dame Seine",
+   "q": "Paris Notre-Dame Seine Eiffel",
    "seg": "Paris",
    "stops": [
     "Paris Gare de l'Est",
     "Notre-Dame de Paris",
-    "Musée du Louvre",
+    "Pont Neuf",
+    "Jardin des Tuileries",
+    "Trocadéro",
     "Tour Eiffel"
    ],
-   "tip": "Hành lý gọn, 1 túi nhỏ mỗi người cho 2 ngày: hôm sau còn đi Brussels rồi mới về.",
-   "title": "Paris, ngủ lại 1 đêm",
+   "tip": "Hành lý gọn, 1 túi nhỏ mỗi người cho 3 ngày 2 đêm. Thứ Bảy ở Paris đông, nên mua vé tàu sông online chọn giờ trước.",
+   "title": "Paris nội thành, tối đi tàu trên sông Seine",
    "walk": 2
   },
   "g01": {
@@ -421,31 +395,6 @@
     "Main Tower"
    ],
    "tip": "Các điểm trong trung tâm Frankfurt gần nhau, đi bộ được, đường bằng phẳng."
-  },
-  "g05": {
-   "date": "2027-04-05",
-   "seg": "Đức",
-   "pic": "palace",
-   "walk": 2,
-   "mode": "",
-   "title": "Nghỉ ở Darmstadt (Heidelberg nếu có sức)",
-   "meta": "Tàu Darmstadt → Heidelberg: khoảng 45 phút–1 tiếng",
-   "move": "Heidelberg: tàu RE hoặc IC từ Darmstadt Hbf đến Heidelberg Hbf, rồi xe buýt 31/32/33 hoặc taxi đến phố cổ (Bismarckplatz/Rathaus-Bergbahn).\nLên lâu đài bằng tàu kéo leo núi Bergbahn từ ga Kornmarkt, vé khứ hồi gộp cả vé vào lâu đài, khoảng €9–12/người. Không phải leo dốc.\nỞ Darmstadt: tram/xe buýt đến Mathildenhöhe khoảng 10 phút từ Luisenplatz.",
-   "plan": [
-    "Nếu mệt sau 2 ngày Paris, Brussels: ngủ nướng, nấu ăn ở nhà.",
-    "Nhẹ nhàng trong Darmstadt: khu Mathildenhöhe (di sản UNESCO), tháp Cưới Hochzeitsturm, nhà thờ Nga có mái vòm vàng.",
-    "Nếu có sức đi Heidelberg: tàu kéo Bergbahn lên lâu đài Heidelberg, ngắm thùng rượu khổng lồ và toàn cảnh sông Neckar.",
-    "Đi bộ xuống phố chính Hauptstraße, qua Cây cầu Cổ (Alte Brücke)."
-   ],
-   "q": "Heidelberg Castle Alte Brücke",
-   "link": "https://vi.wikipedia.org/wiki/Heidelberg",
-   "stops": [
-    "Darmstadt Hbf",
-    "Heidelberg Kornmarkt",
-    "Schloss Heidelberg",
-    "Alte Brücke Heidelberg"
-   ],
-   "tip": "Quyết định sáng hôm đó tùy sức khỏe. Ngày mai phải dậy sớm đi Vechta nên tối nay ngủ sớm."
   },
   "g06": {
    "date": "2027-04-06",
@@ -710,6 +659,58 @@
     "Darmstadt Hbf"
    ],
    "tip": "Sau gần 2 tuần đi liên tục, mấy ngày tới nên nghỉ ở nhà cho lại sức."
+  },
+  "p2": {
+   "date": "2027-04-04",
+   "seg": "Paris",
+   "pic": "palace",
+   "walk": 3,
+   "mode": "transit",
+   "title": "Cung điện Versailles, tối dạo Paris",
+   "meta": "Chủ nhật\nTàu RER C: khoảng 45–55 phút mỗi chiều\nNgủ: Paris, đêm 2/2",
+   "move": "Từ khách sạn đi taxi hoặc metro đến ga Saint-Michel Notre-Dame (hoặc Invalides), rồi tàu RER C hướng Versailles Château Rive Gauche (ga cuối), từ ga đi bộ khoảng 10 phút đường bằng đến cung điện. Vé khoảng €4–5/người mỗi chiều (vé vùng, không dùng vé metro thường).\nCách khác: tàu từ ga Saint-Lazare đến Versailles Rive Droite (khoảng 35 phút, đi bộ khoảng 20 phút), hoặc taxi/Uber khoảng 45 phút.\nVé cung điện phải đặt giờ vào trên trang chính thức chateauversailles.fr. Từ năm 2026 khách ngoài châu Âu trả giá cao hơn (bố mẹ và bác), Linh sống ở Đức trả giá thường. Kiểm tra lại giá khi mua.\nTrong vườn có xe điện nhỏ (petit train) chạy đến khu Trianon và Grand Canal, đỡ phải đi bộ xa.",
+   "plan": [
+    "Khoảng 8:00 đi từ khách sạn, vào cung điện khung giờ 9:00 (Chủ nhật rất đông, càng sớm càng đỡ xếp hàng).",
+    "Cung điện: Sảnh Gương, phòng vua và hoàng hậu, nhà nguyện hoàng gia, khoảng 1,5–2 tiếng.",
+    "Vườn Versailles: Chủ nhật tháng 4 thường có chương trình nhạc nước (Grandes Eaux Musicales), xem lịch trước. Đi xe điện nhỏ đến Trianon nếu bố mẹ còn sức.",
+    "Ăn trưa trong khu vườn hoặc ở thị trấn Versailles, rồi khoảng 14–15 giờ về Paris.",
+    "Chiều: về khách sạn nghỉ ngơi.",
+    "Tối nhẹ nhàng: taxi lên đồi Montmartre (gần khách sạn, khoảng 10 phút), đi cáp kéo (funiculaire) lên nhà thờ Sacré-Cœur ngắm Paris về đêm, ăn tối ở khu Montmartre. Hoặc đại lộ Champs-Élysées và Khải Hoàn Môn lên đèn."
+   ],
+   "q": "Château de Versailles",
+   "link": "https://vi.wikipedia.org/wiki/Cung_điện_Versailles",
+   "stops": [
+    "Versailles Château Rive Gauche",
+    "Château de Versailles",
+    "Jardins du château de Versailles",
+    "Sacré-Cœur de Montmartre"
+   ],
+   "tip": "Cung điện Versailles đóng cửa thứ Hai, nên đi Chủ nhật là hợp lý. Mang giày êm: cung điện và vườn rất rộng. Có xe lăn cho mượn miễn phí ở cửa vào nếu bố mẹ hoặc bác mỏi chân."
+  },
+  "p3": {
+   "date": "2027-04-05",
+   "seg": "Paris",
+   "pic": "guild",
+   "walk": 2,
+   "mode": "",
+   "title": "Sáng Paris, chiều về Darmstadt (Brussels tùy sức)",
+   "meta": "Thứ Hai\nVề thẳng: tàu Paris Est → Darmstadt khoảng 4–4,5 tiếng\nTùy chọn qua Brussels: về đến nhà khoảng 21–22 giờ\nNgủ: nhà Linh, Darmstadt",
+   "move": "Phương án chính (về thẳng): tàu ICE/TGV Paris Est → Frankfurt Hbf (hoặc Mannheim), chuyến khoảng 15–16 giờ, rồi S-Bahn/RE về Darmstadt, về đến khoảng 19–20 giờ. Sparpreis khoảng €40–60/người nếu mua sớm.\nPhương án tùy chọn (nếu còn khỏe): Eurostar từ Paris Gare du Nord → Bruxelles-Midi, 1 giờ 22 phút, chuyến khoảng 12–13 giờ. Gửi túi ở tủ khóa ga Midi, đi tàu 4–5 phút sang Bruxelles-Central. Chiều về: tàu ICE thẳng Bruxelles-Midi → Frankfurt Hbf khoảng 3 giờ, chuyến 17–18 giờ (bahn.de: khoảng €340 cho 4 người), rồi về Darmstadt.\nVé tàu: quyết định đi Brussels hay không từ tối 4/4 rồi mới mua vé ngày 5/4, hoặc mua vé linh hoạt (Flexpreis) để đổi được.",
+   "plan": [
+    "Trả phòng, gửi hành lý ở khách sạn.",
+    "Sáng: bảo tàng Louvre (mở cửa thứ Hai; bảo tàng Orsay đóng cửa thứ Hai). Đặt giờ vào 9:00. Xem tượng Thần Vệ Nữ Milo, tượng Thần Chiến thắng Samothrace, tranh Mona Lisa, khoảng 2–2,5 tiếng là đủ.",
+    "Về thẳng (phương án chính): ăn trưa quanh Palais-Royal, dạo vườn Palais-Royal, lấy hành lý, tàu khoảng 15–16 giờ từ Paris Est về Darmstadt.",
+    "Tùy chọn, chỉ khi cả nhà còn khỏe: rời Louvre khoảng 11 giờ, lấy hành lý, Eurostar khoảng 12–13 giờ đi Brussels.",
+    "Tùy chọn Brussels (3–4 tiếng): khu thương xá mái kính Galeries Royales Saint-Hubert, quảng trường Grand-Place (ăn khoai tây chiên, bánh waffle), tượng Manneken Pis. Khoảng 16:30 quay lại ga, tàu ICE 17–18 giờ về Đức."
+   ],
+   "q": "Musée du Louvre",
+   "link": "https://vi.wikipedia.org/wiki/Bảo_tàng_Louvre",
+   "stops": [
+    "Musée du Louvre",
+    "Jardin du Palais-Royal",
+    "Paris Gare de l'Est"
+   ],
+   "tip": "Ngày mai (6/4) phải đi tàu sớm lên Vechta, nên nếu thấy mệt thì về thẳng, bỏ Brussels. Thứ Hai ở Brussels nhiều bảo tàng đóng cửa, nhưng Grand-Place, Galeries và các tiệm sô-cô-la vẫn mở."
   }
  },
  "estimates": {
@@ -854,37 +855,37 @@
    "seg": "Du thuyền & Tây Ban Nha"
   },
   "x20": {
-   "eur": 200,
-   "item": "Tàu Darmstadt → Paris (1 chiều)",
-   "note": "vé Sparpreis khoảng €30–60/người, mua sớm",
+   "eur": 180,
+   "item": "Tàu Darmstadt → Paris 3/4",
+   "note": "bahn.de 14/12/2026: Super Sparpreis Europa €179,96 cho 4 người, chuyến 6:30",
    "order": 20,
    "seg": "Paris"
   },
   "x21": {
    "eur": 100,
-   "item": "Thuyền Batobus, cáp kéo Montmartre",
-   "note": "Batobus vé ngày khoảng €20–25/người",
+   "item": "Tàu du ngoạn sông Seine tối 3/4, cáp kéo Montmartre",
+   "note": "ước tính: tàu sông khoảng €18–22/người, cáp kéo dùng vé metro",
    "order": 21,
    "seg": "Paris"
   },
   "x22": {
-   "eur": 200,
-   "item": "Ăn uống 2 ngày Paris",
+   "eur": 300,
+   "item": "Ăn uống 3 ngày Paris (3–5/4)",
    "note": "",
    "order": 22,
    "seg": "Paris"
   },
   "x23": {
-   "eur": 320,
-   "item": "Eurostar Paris → Brussels + ICE Brussels → Darmstadt",
-   "note": "khoảng €35/người Eurostar + €45/người ICE nếu mua sớm",
+   "eur": 340,
+   "item": "(Tùy chọn) Về qua Brussels 5/4: phần trả thêm",
+   "note": "Eurostar Paris → Brussels khoảng €160–240 cho 4 người + ICE Brussels → Darmstadt khoảng €340 (bahn.de), trừ vé về thẳng €200. Không đi Brussels thì bớt khoản này",
    "order": 23,
    "seg": "Bỉ"
   },
   "x24": {
    "eur": 120,
-   "item": "Ăn uống, sô-cô-la, tủ gửi đồ ở Brussels",
-   "note": "",
+   "item": "(Tùy chọn) Ăn uống, sô-cô-la, tủ gửi đồ ở Brussels",
+   "note": "chỉ khi đi Brussels",
    "order": 24,
    "seg": "Bỉ"
   },
@@ -917,9 +918,9 @@
    "seg": "Hà Lan"
   },
   "x29": {
-   "eur": 220,
-   "item": "Khách sạn Paris 1 đêm (3/4)",
-   "note": "gần Gare du Nord / Gare de l'Est, 4 người",
+   "eur": 440,
+   "item": "Khách sạn Paris 2 đêm (3/4 và 4/4)",
+   "note": "ước tính khoảng €220/đêm cho 4 người (2 phòng đôi hoặc phòng gia đình, thường €180–260/đêm) × 2 đêm = €440 ≈ 13.200.000 ₫, gần Gare de l'Est / Gare du Nord",
    "order": 22.5,
    "seg": "Paris"
   },
@@ -928,13 +929,6 @@
    "item": "Đón sân bay 1/4, vé tàu Frankfurt 2/4",
    "note": "taxi sân bay khoảng €60–80 cả nhà; vé nhóm RMV trong ngày",
    "order": 30,
-   "seg": "Đức"
-  },
-  "x31": {
-   "eur": 100,
-   "item": "Heidelberg 5/4 (nếu đi)",
-   "note": "tàu khứ hồi + Bergbahn và lâu đài khoảng €9–12/người",
-   "order": 31,
    "seg": "Đức"
   },
   "x32": {
@@ -999,6 +993,27 @@
    "note": "ở nhà người thân nên không tính tiền khách sạn",
    "order": 40,
    "seg": "Đức"
+  },
+  "x41": {
+   "eur": 200,
+   "item": "Cung điện Versailles 4/4: vé vào + tàu RER C khứ hồi",
+   "note": "ước tính: từ 2026 khách ngoài châu Âu trả giá cao hơn; RER khoảng €4–5/người/chiều; xe điện nhỏ trong vườn tính thêm",
+   "order": 22.6,
+   "seg": "Paris"
+  },
+  "x42": {
+   "eur": 120,
+   "item": "Bảo tàng Louvre sáng 5/4",
+   "note": "từ 14/1/2026: khách ngoài EU €32/người × 3 + Linh €22 = €118",
+   "order": 22.7,
+   "seg": "Paris"
+  },
+  "x43": {
+   "eur": 200,
+   "item": "Tàu Paris → Darmstadt 5/4 (về thẳng)",
+   "note": "ước tính Sparpreis khoảng €40–60/người nếu mua sớm",
+   "order": 22.8,
+   "seg": "Paris"
   }
  },
  "tickets": {
@@ -1127,7 +1142,7 @@
    "cur": "EUR",
    "date": "2027-04-03",
    "kind": "train",
-   "note": "Frankfurt Hbf (hoặc Mannheim) → Paris Est. Đi chuyến buổi sáng.",
+   "note": "Frankfurt Hbf (hoặc Mannheim) → Paris Est. bahn.de 14/12/2026: chuyến 6:30, Super Sparpreis Europa €179,96 cho 4 người.",
    "price": 0,
    "ref": "",
    "status": "todo",
@@ -1139,36 +1154,36 @@
    "cur": "EUR",
    "date": "2027-04-03",
    "kind": "hotel",
-   "note": "4 người, gần Gare du Nord / Gare de l'Est.",
+   "note": "4 người, gần Gare de l'Est / Gare du Nord. Ước tính €180–260/đêm. Hỏi khách sạn cho gửi hành lý sáng 5/4 sau khi trả phòng.",
    "price": 0,
    "ref": "",
    "status": "todo",
    "time": "",
-   "title": "Khách sạn Paris, 1 đêm (3/4)"
+   "title": "Khách sạn Paris, 2 đêm (3/4 và 4/4)"
   },
   "t13": {
    "carrier": "Eurostar",
    "cur": "EUR",
-   "date": "2027-04-04",
+   "date": "2027-04-05",
    "kind": "train",
-   "note": "Paris Gare du Nord → Bruxelles-Midi, chuyến khoảng 11–12 giờ.",
+   "note": "Chỉ mua nếu quyết định đi Brussels. Paris Gare du Nord → Bruxelles-Midi, chuyến khoảng 12–13 giờ.",
    "price": 0,
    "ref": "",
    "status": "todo",
    "time": "",
-   "title": "Eurostar Paris → Brussels"
+   "title": "(Tùy chọn) Eurostar Paris → Brussels"
   },
   "t14": {
    "carrier": "DB ICE",
    "cur": "EUR",
-   "date": "2027-04-04",
+   "date": "2027-04-05",
    "kind": "train",
-   "note": "Bruxelles-Midi → Frankfurt Hbf → Darmstadt, chuyến 17–18 giờ.",
+   "note": "Chỉ mua nếu đi Brussels (thay cho vé Paris → Darmstadt). Bruxelles-Midi → Frankfurt Hbf → Darmstadt, chuyến 17–18 giờ.",
    "price": 0,
    "ref": "",
    "status": "todo",
    "time": "",
-   "title": "Tàu Brussels → Darmstadt"
+   "title": "(Tùy chọn) Tàu Brussels → Darmstadt"
   },
   "t15": {
    "carrier": "DB + NordWestBahn",
@@ -1241,6 +1256,54 @@
    "status": "todo",
    "time": "",
    "title": "Đăng ký lên mái vòm Reichstag"
+  },
+  "t21": {
+   "cur": "EUR",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "carrier": "DB / SNCF (ICE hoặc TGV)",
+   "date": "2027-04-05",
+   "kind": "train",
+   "time": "",
+   "title": "Tàu Paris → Darmstadt",
+   "note": "Paris Est → Frankfurt Hbf (hoặc Mannheim) → Darmstadt, chuyến khoảng 15–16 giờ. Không cần nếu đi vòng qua Brussels."
+  },
+  "t22": {
+   "cur": "EUR",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "carrier": "Château de Versailles",
+   "date": "2027-04-04",
+   "kind": "other",
+   "time": "09:00",
+   "title": "Vé cung điện Versailles (đặt giờ vào)",
+   "note": "Mua trên chateauversailles.fr. Chủ nhật đông, chọn giờ vào sớm. Xem lịch nhạc nước trong vườn. Cung điện đóng cửa thứ Hai."
+  },
+  "t23": {
+   "cur": "EUR",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "carrier": "Bateaux Parisiens / Vedettes du Pont Neuf",
+   "date": "2027-04-03",
+   "kind": "other",
+   "time": "20:30",
+   "title": "Tàu du ngoạn sông Seine buổi tối",
+   "note": "Khoảng 1 tiếng, khoảng €18–22/người, mua online chọn giờ."
+  },
+  "t24": {
+   "cur": "EUR",
+   "price": 0,
+   "ref": "",
+   "status": "todo",
+   "carrier": "Musée du Louvre",
+   "date": "2027-04-05",
+   "kind": "other",
+   "time": "09:00",
+   "title": "Vé bảo tàng Louvre (đặt giờ vào)",
+   "note": "Bắt buộc đặt giờ online. Khách ngoài EU €32/người, Linh (sống ở Đức) €22."
   }
  },
  "expenses": {
