@@ -155,18 +155,18 @@ footer a{color:var(--sea2)}
     <div class="top">
       <div>
         <h1>Tháng 4/2027 cùng bố mẹ và bác</h1>
-        <p>Một tháng ở Đức (nhà Linh ở Darmstadt), Paris 2 đêm (có Versailles), thăm người thân ở Vechta, Hannover và Berlin, du thuyền MSC từ Tarragona qua Pháp, Ý, Ibiza đến Valencia, ghé Madrid, rồi bay về München thăm cậu Sơn, dì Hiền.</p>
+        <p>Một tháng ở Đức (nhà Linh ở Darmstadt), Paris 2 đêm (có Versailles), thăm người thân ở Vechta, Hannover và Berlin, du thuyền MSC từ Tarragona qua Pháp, Ý, Ibiza đến Valencia, ghé Madrid, rồi bay về München, xuống Füssen thăm cậu Sơn, dì Hiền (có lâu đài Neuschwanstein).</p>
       </div>
       <div class="facts">
         <div class="fact"><b>1/4</b><span>bố mẹ và bác sang Đức</span></div>
         <div class="fact"><b>6–13/4</b><span>Vechta, Hannover, Berlin: ở nhà người thân</span></div>
         <div class="fact"><b>14–24/4</b><span>Tây Ban Nha, du thuyền MSC 7 đêm (đã đặt)</span></div>
-        <div class="fact"><b>24–27/4</b><span>München, nhà dì Hiền</span></div>
+        <div class="fact"><b>24–27/4</b><span>Füssen, nhà dì Hiền</span></div>
         <div class="fact"><b id="f-budget">280 tr ₫</b><span>ngân sách cả tháng, 4 người</span></div>
       </div>
     </div>
     <div class="mleg" aria-hidden="true"><span><i style="width:22px;height:4px;background:#ffd23f;border-radius:2px"></i>tàu MSC</span><span><i style="width:22px;border-top:2px dotted #fff"></i>máy bay, tàu hỏa</span><span><i style="width:11px;height:11px;border-radius:50%;background:#ffb3d1"></i>đi chơi từ Đức</span></div>
-    <div class="fig" id="map" role="img" aria-label="Bản đồ: Darmstadt đi Paris (2 đêm) rồi về; đi Vechta, Hannover, Berlin rồi về; Keukenhof; bay Barcelona; du thuyền Tarragona, Marseille, Genova, Roma, Palermo, Ibiza, Valencia; tàu lên Madrid; bay München; tàu về Darmstadt"></div>
+    <div class="fig" id="map" role="img" aria-label="Bản đồ: Darmstadt đi Paris (2 đêm) rồi về; đi Vechta, Hannover, Berlin rồi về; Keukenhof; bay Barcelona; du thuyền Tarragona, Marseille, Genova, Roma, Palermo, Ibiza, Valencia; tàu lên Madrid; bay München, tàu xuống Füssen; tàu về Darmstadt"></div>
   </div>
 </header>
 
@@ -223,7 +223,7 @@ footer a{color:var(--sea2)}
         <label class="full">Nội dung<input id="e-desc" required placeholder="Ăn trưa ở Genova"></label>
         <label>Số tiền<input type="number" step="0.01" min="0" id="e-amt" required></label>
         <label>Tiền<select id="e-cur"><option>EUR</option><option>VND</option></select></label>
-        <button class="pri" type="submit">Thêm khoản chi</button>
+        <input type="hidden" id="e-id"><button class="pri" type="submit" id="e-sub">Thêm khoản chi</button><button type="button" id="e-cancel" hidden>Hủy sửa</button>
       </form>
       <p class="tip">Tỷ giá cố định: €1 = 30.000 ₫. Bấm nút € / VND trên thanh menu để xem mọi số tiền theo một đơn vị.</p>
       <div id="elist" style="margin-top:12px"></div>
@@ -233,7 +233,7 @@ footer a{color:var(--sea2)}
 </div></section>
 
 <section class="band" id="p-du-tru" hidden><div class="wrap">
-  <h2>Dự trù chi phí</h2>
+  <div class="toolbar"><h2 style="margin:0">Dự trù chi phí</h2><button class="pri" id="add-x" hidden>+ Thêm khoản</button></div>
   <p class="note">Giá tra trên mạng ngày 1/12/2026 cho 4 người, làm tròn. Những ngày đi tàu du lịch không tính ăn ngoài vì ăn 3 bữa trên tàu, chỉ tính vé tàu xe và vé tham quan. Sửa con số trực tiếp trong ô, trang tự lưu.</p>
   <div class="split">
     <div class="card"><div style="color:var(--mut);font-size:14px">Tổng dự trù</div><div class="big" id="x-total">0</div><div class="bar"><i id="x-bar" style="width:0"></i></div><div style="font-size:14px" id="x-line"></div><h3 style="margin:18px 0 10px">Theo chuyến</h3><div class="cats" id="x-seg"></div></div>
@@ -322,6 +322,16 @@ footer a{color:var(--sea2)}
 
 <dialog id="dlg-img"><img id="big-img" alt="Mã QR hoặc vé"><button type="button">Đóng</button></dialog>
 
+<dialog id="dlg-x"><form id="xform" class="grid" method="dialog">
+  <h3 class="full">Khoản dự trù</h3>
+  <input type="hidden" id="xe-id">
+  <label>Chuyến<select id="xe-seg"></select></label>
+  <label>Số tiền (€, cả nhóm)<input type="number" min="0" step="1" id="xe-eur" required></label>
+  <label class="full">Khoản<input id="xe-item" required placeholder="Vé tàu Darmstadt → Paris"></label>
+  <label class="full">Ghi chú<input id="xe-note"></label>
+  <div class="full" style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" value="save">Lưu</button><button value="cancel" formnovalidate>Hủy</button><button type="button" id="xe-del" style="margin-left:auto">Xóa</button></div>
+</form></dialog>
+
 <dialog id="dlg-t"><form id="tform" class="grid" method="dialog">
   <h3 class="full">Vé / đặt chỗ</h3>
   <input type="hidden" id="t-id">
@@ -348,7 +358,7 @@ const $=id=>document.getElementById(id);
 const RATE=30000;
 let db=null,assets=null,downloads=null,ests=[],days=[],tickets=[],expenses=[],photos=[],settings={perPerson:70000000,people:4},seg='Tất cả';
 let cur='VND';try{cur=localStorage.getItem('cur')||'VND'}catch(e){}
-const SEGS=['Đức','Paris','Hà Lan','Du thuyền & Tây Ban Nha'];
+const SEGS=['Đức','Paris','Hà Lan','Du thuyền & Tây Ban Nha','General'];
 const CATS=['Vé máy bay','Tàu, xe','Du thuyền','Khách sạn','Ăn uống','Tham quan','Mua sắm','Khác'];
 const WHO=['Linh','Bố','Mẹ','Bác'];
 const WD=['Chủ nhật','Thứ 2','Thứ 3','Thứ 4','Thứ 5','Thứ 6','Thứ 7'];
@@ -438,7 +448,7 @@ setInterval(()=>{if(document.visibilityState==='visible')sbRefresh()},60000);
 
 /* ---------- map ---------- */
 const P=[
- {n:'Darmstadt',lon:8.65,lat:49.87,k:'home',l:[8,-8,'start']},{n:'Vechta',lon:8.29,lat:52.73,k:'trip',l:[-8,4,'end']},{n:'Hannover',lon:9.73,lat:52.37,k:'trip',l:[0,20,'middle']},{n:'Berlin',lon:13.40,lat:52.52,k:'trip',l:[0,-12,'middle']},{n:'München',lon:11.58,lat:48.14,k:'trip',l:[10,4,'start']},{n:'Paris',lon:2.35,lat:48.86,k:'trip',l:[-8,4,'end']},{n:'Keukenhof',lon:4.55,lat:52.27,k:'trip',l:[-8,4,'end']},
+ {n:'Darmstadt',lon:8.65,lat:49.87,k:'home',l:[8,-8,'start']},{n:'Vechta',lon:8.29,lat:52.73,k:'trip',l:[-8,4,'end']},{n:'Hannover',lon:9.73,lat:52.37,k:'trip',l:[0,20,'middle']},{n:'Berlin',lon:13.40,lat:52.52,k:'trip',l:[0,-12,'middle']},{n:'München',lon:11.58,lat:48.14,k:'city',l:[10,4,'start']},{n:'Füssen',lon:10.70,lat:47.57,k:'trip',l:[10,10,'start']},{n:'Paris',lon:2.35,lat:48.86,k:'trip',l:[-8,4,'end']},{n:'Keukenhof',lon:4.55,lat:52.27,k:'trip',l:[-8,4,'end']},
  {n:'Barcelona',lon:2.17,lat:41.39,k:'city',l:[10,-6,'start']},{n:'Tarragona',lon:1.25,lat:41.11,k:'port',l:[-10,16,'end']},
  {n:'Marseille',lon:5.37,lat:43.30,k:'port',l:[0,-12,'middle']},{n:'Genova',lon:8.93,lat:44.41,k:'port',l:[10,-8,'start']},{n:'Roma',lon:11.80,lat:42.09,k:'port',l:[10,4,'start']},
  {n:'Palermo',lon:13.36,lat:38.12,k:'port',l:[0,22,'middle']},{n:'Ibiza',lon:1.43,lat:38.91,k:'port',l:[0,22,'middle']},{n:'Valencia',lon:-0.33,lat:39.45,k:'port',l:[-10,4,'end']},
@@ -461,7 +471,7 @@ const drawMap=()=>{
    <defs><pattern id="wv" width="22" height="12" patternUnits="userSpaceOnUse"><path d="M0 6 q5.5-5 11 0 t11 0" fill="none" stroke="#ffffff14" stroke-width="1.4"/></pattern></defs>
    <rect width="${W}" height="${H}" fill="url(#wv)"/>
    ${dash(seg('Darmstadt','Paris',.1),.9)}${dash(seg('Darmstadt','Keukenhof',-.1),.9)}${dash(seg('Darmstadt','Vechta',-.08),.9)}${dash(seg('Vechta','Hannover',.1),.9)}${dash(seg('Hannover','Berlin',.1),.9)}${dash(seg('Berlin','Darmstadt',.08),.9)}
-   ${dash(seg('Darmstadt','Barcelona',.16),1)}${dash(seg('Barcelona','Tarragona',.2),1)}${dash(seg('Valencia','Madrid',.15),1)}${dash(seg('Madrid','München',-.1),.45)}${dash(seg('München','Darmstadt',.1),.9)}
+   ${dash(seg('Darmstadt','Barcelona',.16),1)}${dash(seg('Barcelona','Tarragona',.2),1)}${dash(seg('Valencia','Madrid',.15),1)}${dash(seg('Madrid','München',-.1),.45)}${dash(seg('München','Füssen',.1),.9)}${dash(seg('Füssen','Darmstadt',.1),.9)}
    <path d="${sp}" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>
    ${P.map(p=>{const [x,y]=pt[p.n],l=L[p.n];return `<circle cx="${x}" cy="${y}" r="${p.k==='home'?8:6}" fill="${col[p.k]}" stroke="var(--sea)" stroke-width="2"/><text x="${x+l[0]}" y="${y+l[1]}" text-anchor="${l[2]}">${p.n}</text>`}).join('')}
    ${sm?'':`<g transform="translate(6,18)"><line x1="0" y1="0" x2="26" y2="0" stroke="#ffd23f" stroke-width="4"/><text x="32" y="5" style="stroke-width:0">tàu MSC</text>
@@ -586,7 +596,7 @@ const renderExp=()=>{
   if(document.activeElement!==$('b-n'))$('b-n').value=settings.people||4;
   $('bySeg').innerHTML=bars('seg',SEGS);$('cats').innerHTML=bars('cat',CATS);$('payers').innerHTML=bars('who',WHO);
   const e=[...expenses].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
-  $('elist').innerHTML=e.length?`<div class="scroll"><table class="stack"><thead><tr><th>Ngày</th><th>Nội dung</th><th>Chuyến</th><th>Ai trả</th><th class="n">Số tiền</th><th></th></tr></thead><tbody>${e.map(x=>`<tr><td data-l="Ngày">${esc((x.date||'').split('-').reverse().slice(0,2).join('/'))}</td><td data-l="Nội dung">${esc(x.desc)}<div class="tip" style="margin:0">${esc(x.cat)}</div></td><td data-l="Chuyến">${esc(x.seg)}</td><td data-l="Ai trả">${esc(x.who)}</td><td class="n" data-l="Số tiền">${money(toE(x.amt,x.cur))}${x.cur!==cur?`<div class="tip" style="margin:0">${x.cur==='VND'?esc((+x.amt).toLocaleString('vi-VN'))+' ₫':'€'+esc((+x.amt).toLocaleString('vi-VN'))}</div>`:''}</td><td>${editable()?`<button class="sm" data-edel="${esc(x.id)}">Xóa</button>`:''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">Chưa có khoản chi nào.</div>`;
+  $('elist').innerHTML=e.length?`<div class="scroll"><table class="stack"><thead><tr><th>Ngày</th><th>Nội dung</th><th>Chuyến</th><th>Ai trả</th><th class="n">Số tiền</th><th></th></tr></thead><tbody>${e.map(x=>`<tr><td data-l="Ngày">${esc((x.date||'').split('-').reverse().slice(0,2).join('/'))}</td><td data-l="Nội dung">${esc(x.desc)}<div class="tip" style="margin:0">${esc(x.cat)}</div></td><td data-l="Chuyến">${esc(x.seg)}</td><td data-l="Ai trả">${esc(x.who)}</td><td class="n" data-l="Số tiền">${money(toE(x.amt,x.cur))}${x.cur!==cur?`<div class="tip" style="margin:0">${x.cur==='VND'?esc((+x.amt).toLocaleString('vi-VN'))+' ₫':'€'+esc((+x.amt).toLocaleString('vi-VN'))}</div>`:''}</td><td style="white-space:nowrap">${editable()?`<button class="sm" data-eedit="${esc(x.id)}">Sửa</button> <button class="sm" data-edel="${esc(x.id)}">Xóa</button>`:''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">Chưa có khoản chi nào.</div>`;
 };
 
 /* ---------- gallery ---------- */
@@ -597,7 +607,7 @@ const renderGal=()=>{
   $('gal-up').hidden=!(editable()&&assets);
   if($('dlg-ph').open)phPos();
 };
-const renderEst=()=>{
+const renderEst=()=>{$('add-x').hidden=!editable();
   const e=[...ests].sort((a,b)=>(a.order??0)-(b.order??0));const tot=e.reduce((s,x)=>s+(+x.eur||0),0);
   const budget=toE((+settings.perPerson||0)*(+settings.people||4),'VND');
   $('x-total').textContent=money(tot);$('x-bar').style.width=budget?Math.min(100,tot/budget*100)+'%':'0';
@@ -606,8 +616,17 @@ const renderEst=()=>{
   $('x-seg').innerHTML=SEGS.filter(k=>m[k]).map(k=>`<div class="cat"><span>${esc(k)}</span><div class="b" style="width:${m[k]/mx*100}%"></div><b class="n">${short(m[k])}</b></div>`).join('');
   if(document.activeElement?.dataset?.xid)return;
   let last='';$('x-rows').innerHTML=e.length?e.map(x=>{const h=x.seg!==last?`<tr><td colspan="2" style="font-weight:700;color:var(--sea2);padding-top:14px">${esc(x.seg)}</td></tr>`:'';last=x.seg;
-    return h+`<tr><td data-l="Khoản">${esc(x.item)}${x.note?`<div class="tip" style="margin:0">${esc(x.note)}</div>`:''}</td><td class="n" data-l="Dự trù">${editable()?`€<input type="number" min="0" value="${+x.eur||0}" data-xid="${esc(x.id)}" style="width:6.5em;text-align:right;padding:6px">`:'€'+(+x.eur||0)}${cur==='VND'?`<div class="tip" style="margin:0">${money(+x.eur||0)}</div>`:''}</td></tr>`}).join(''):'<tr><td colspan="2"><div class="empty">Đang tải...</div></td></tr>';
+    return h+`<tr><td data-l="Khoản">${esc(x.item)}${x.note?`<div class="tip" style="margin:0">${esc(x.note)}</div>`:''}${editable()?`<div><button class="sm" data-xedit="${esc(x.id)}" style="margin-top:4px">Sửa</button></div>`:''}</td><td class="n" data-l="Dự trù">${editable()?`€<input type="number" min="0" value="${+x.eur||0}" data-xid="${esc(x.id)}" style="width:6.5em;text-align:right;padding:6px">`:'€'+(+x.eur||0)}${cur==='VND'?`<div class="tip" style="margin:0">${money(+x.eur||0)}</div>`:''}</td></tr>`}).join(''):'<tr><td colspan="2"><div class="empty">Đang tải...</div></td></tr>';
 };
+fillSel('xe-seg',SEGS);
+const openX=x=>{$('xe-id').value=x?.id||'';$('xe-seg').value=x?.seg||(seg!=='Tất cả'?seg:'Đức');$('xe-item').value=x?.item||'';$('xe-eur').value=x?(+x.eur||0):'';$('xe-note').value=x?.note||'';const d=$('xe-del');d.hidden=!x;delete d.dataset.sure;d.textContent='Xóa';$('dlg-x').showModal()};
+$('add-x').onclick=()=>openX(null);
+$('x-rows').addEventListener('click',e=>{const id=e.target.dataset.xedit;if(id)openX(ests.find(x=>x.id===id))});
+$('dlg-x').addEventListener('close',async()=>{if($('dlg-x').returnValue!=='save'||!db)return;const id=$('xe-id').value;
+  const o={seg:$('xe-seg').value,item:$('xe-item').value.trim(),eur:+$('xe-eur').value||0,note:$('xe-note').value.trim()};const old=ests.find(x=>x.id===id);
+  if(old&&old.seg===o.seg)o.order=old.order??0;else{const s=ests.filter(x=>x.seg===o.seg);o.order=s.length?Math.max(...s.map(x=>+x.order||0))+0.01:Math.max(0,...ests.map(x=>+x.order||0))+1}
+  try{id?await db.doc('estimates/'+id).set(o):await db.collection('estimates').add(o)}catch(e){alertMsg('Không lưu được: '+(e?.code||''))}});
+$('xe-del').onclick=async()=>{const b=$('xe-del');if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Bấm lần nữa để xóa';return}delete b.dataset.sure;b.textContent='Xóa';await db.doc('estimates/'+$('xe-id').value).delete().catch(()=>{});$('dlg-x').close()};
 $('x-rows').addEventListener('change',async e=>{const id=e.target.dataset.xid;if(!id||!db)return;await db.doc('estimates/'+id).update({eur:+e.target.value||0}).catch(()=>{});e.target.blur()});
 const dayPhotos=id=>photos.filter(p=>p.day===id).sort((a,b)=>((a.ord??1e9)-(b.ord??1e9))||(a.at||'').localeCompare(b.at||''));
 const dayOpts=(cur,withNone)=>{const ds=[...days].sort((a,b)=>(a.date||'9').localeCompare(b.date||'9'));return (withNone?`<option value=""${!cur?' selected':''}>Chưa gắn ngày</option>`:`<option value="" disabled>Chuyển sang ngày...</option>`)+ds.map(d=>{const dt=d.date?new Date(d.date+'T12:00'):null;return `<option value="${esc(d.id)}"${d.id===cur?' selected':''}>${dt?dt.getDate()+'/'+(dt.getMonth()+1)+' ':''}${esc(d.title)}</option>`}).join('')};
@@ -677,10 +696,15 @@ $('dlg-t').addEventListener('close',async()=>{if($('dlg-t').returnValue!=='save'
 $('t-del').onclick=async()=>{const b=$('t-del');if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Bấm lần nữa để xóa';return}delete b.dataset.sure;b.textContent='Xóa';await db.doc('tickets/'+$('t-id').value).delete().catch(()=>{});$('dlg-t').close()};
 
 /* ---------- expense + budget ---------- */
+const eReset=()=>{$('e-id').value='';$('e-sub').textContent='Thêm khoản chi';$('e-cancel').hidden=true;$('e-desc').value='';$('e-amt').value=''};
+$('e-cancel').onclick=()=>{eReset();$('e-msg').textContent=''};
 $('eform').addEventListener('submit',async e=>{e.preventDefault();if(!db)return;
   const o={date:$('e-date').value,seg:$('e-seg').value,cat:$('e-cat').value,who:$('e-who').value,desc:$('e-desc').value.trim(),amt:+$('e-amt').value,cur:$('e-cur').value};
-  try{await db.collection('expenses').add(o);$('e-desc').value='';$('e-amt').value='';$('e-msg').textContent='Đã thêm.'}catch(x){$('e-msg').textContent='Không lưu được: '+(x?.code||'')}});
-$('elist').addEventListener('click',async e=>{const b=e.target,id=b.dataset.edel;if(!id)return;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Chắc chưa?';return}await db.doc('expenses/'+id).delete().catch(()=>{})});
+  const id=$('e-id').value;
+  try{if(id){await db.doc('expenses/'+id).set(o);eReset();$('e-msg').textContent='Đã lưu thay đổi.'}else{await db.collection('expenses').add(o);$('e-desc').value='';$('e-amt').value='';$('e-msg').textContent='Đã thêm.'}}catch(x){$('e-msg').textContent='Không lưu được: '+(x?.code||'')}});
+$('elist').addEventListener('click',async e=>{const b=e.target;
+  if(b.dataset.eedit){const x=expenses.find(v=>v.id===b.dataset.eedit);if(!x)return;$('e-id').value=x.id;['date','seg','cat','who','desc','amt','cur'].forEach(k=>$('e-'+k).value=x[k]??'');$('e-sub').textContent='Lưu thay đổi';$('e-cancel').hidden=false;$('e-msg').textContent='Đang sửa: '+(x.desc||'');$('eform').scrollIntoView({behavior:'smooth',block:'start'});$('e-desc').focus({preventScroll:true});return}
+  const id=b.dataset.edel;if(!id)return;if(id===$('e-id').value)eReset();if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Chắc chưa?';return}await db.doc('expenses/'+id).delete().catch(()=>{})});
 $('bform').addEventListener('submit',async e=>{e.preventDefault();if(!db)return;await db.doc('settings/main').set({perPerson:+$('b-pp').value||0,people:+$('b-n').value||4}).catch(x=>$('e-msg').textContent='Không lưu được: '+(x?.code||''))});
 
 /* ---------- photos ---------- */
